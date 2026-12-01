@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-01T04:00:07.241Z",
+  "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+  "protocol": "professor-lock-mint-cancel-v2",
+  "ui": "http://127.0.0.1:8680",
+  "challengeSeconds": 30,
+  "watcher": {
+    "running": true,
+    "canceller": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+    "cancelled": 0,
+    "pending": 0
+  },
+  "accounting": {
+    "vault": "0",
+    "wwl": "0",
+    "outstanding": "0",
+    "totalLocked": "1000000000000000000",
+    "totalUnlocked": "1000000000000000000",
+    "conserved": true
+  },
+  "sources": 2,
+  "claims": 2,
+  "transactionsSubmitted": 0
+}

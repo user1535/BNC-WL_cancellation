@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>WL · Lock / Mint 브리지</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">W</span><span>WL LAB<span class="brand-sub">LOCAL EXPERIMENT</span></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <a class="nav-item active" href="#workspace"><span>⇄</span> 감시·취소 브리지 <i></i></a>
+    <a class="nav-item" href="#claims-section"><span>◷</span> 청구 모니터</a>
+    <a class="nav-item" href="#activity-section"><span>≡</span> 실행 기록</a>
+    <div class="side-bottom"><span class="network-dot"></span> 로컬 전용 실험 환경<br><span>ANVIL · 31337 / 31338</span></div>
+  </aside>
+  <div class="page">
+    <header class="topbar"><span>프로토콜 실험 <span class="slash">/</span> Native WL · 감시·취소 방식</span><div class="top-status"><span class="network-dot"></span> LOCALNET <span class="version">v0.2</span></div></header>
+    <main id="workspace">
+      <div class="page-title"><div><div class="eyebrow">NATIVE WL · LOCK / MINT / BURN / UNLOCK</div><h1>WL을 잠그고, 다른 체인에서 사용합니다.</h1><p>체인 A의 네이티브 WL을 Vault에 보관하고 체인 B에서 wWL을 발행하는 로컬 실험입니다.</p></div><span class="experiment-badge">실험용 프로토타입</span></div>
+
+      <section class="trust-note"><span class="note-icon">i</span><div><strong>이 브리지는 감시자의 적시 취소를 신뢰합니다.</strong><p>사전 승인 서명 없이 청구를 등록하고 대기 시간이 지나면 실행합니다. 서버가 중단되거나 취소가 늦으면 부정 청구도 실행될 수 있습니다. 로컬 테스트 자산만 사용합니다.</p></div></section>
+
+      <div class="overview">
+        <section class="metric"><div class="metric-label">감시 매크로 <span id="watcher-indicator" class="status-pill">연결 중</span></div><div class="metric-value" id="watcher-state">—</div><div class="metric-detail" id="watcher-detail">서버 상태를 확인합니다</div></section>
+        <section class="metric"><div class="metric-label">청구 대기 시간 <span class="metric-icon">◷</span></div><div class="metric-value"><span id="challenge-seconds">—</span><small>초</small></div><div class="metric-detail">대기 시간 중 잘못된 청구를 취소</div></section>
+        <section class="metric"><div class="metric-label">등록된 청구 <span class="metric-icon">⇄</span></div><div class="metric-value" id="claim-count">0</div><div class="metric-detail"><span id="cancel-count">0</span>건 취소 · <span id="executed-count">0</span>건 실행</div></section>
+      </div>
+
+      <section class="wallet-bar"><div class="wallet-copy"><span class="wallet-icon">▣</span><div><strong>브라우저 데모 지갑</strong><div id="wallet-address">지갑을 연결하면 자산 작업을 시작할 수 있습니다.</div></div></div><div class="wallet-controls"><select id="account-select" data-testid="account-select" aria-label="데모 계정"><option value="1">데모 계정 A</option><option value="2">데모 계정 B</option></select><button id="connect-wallet" data-testid="connect-wallet" class="button dark">로컬 데모 지갑 연결 <span>↗</span></button></div></section>
+      <p class="fixture-note">공개 Anvil 테스트 키를 브라우저 안에서만 사용합니다. 잠금·소각·청구·실행 거래는 이 지갑이 서명하고, 서버는 취소 거래만 보냅니다.</p><section class="auto-panel"><div class="auto-panel-heading"><strong>청구와 실행 자동 이어가기</strong><label class="auto-option"><input id="auto-execute" data-testid="auto-execute" type="checkbox" checked> 대기 후 실행까지 자동</label></div><p id="auto-flow-status" data-status="idle" data-stage="idle" data-id="" role="status">잠금 또는 소각 버튼을 누르면 청구 등록과 대기 후 실행까지 브라우저가 이어서 진행합니다.</p><p class="auto-help">브라우저 지갑이 후속 거래를 서명합니다. 창을 닫으면 자동 진행이 멈추며, 같은 지갑을 다시 연결하면 시작했던 기록만 이어갑니다. 기존 미청구 기록은 자동 처리하지 않습니다.</p><div class="auto-recovery"><button id="auto-flow-resume-button" data-testid="auto-flow-resume-button" class="button secondary" hidden>자동 진행 이어가기</button><button id="auto-flow-archive-button" data-testid="auto-flow-archive-button" class="button secondary" hidden>기록 보관 · 수동 처리</button></div></section>
+
+      <div class="work-grid">
+        <section class="card source-card"><div class="card-heading"><span class="step-marker">01</span><div><h2>WL 잠금 <span class="heading-en">LOCK</span></h2><p>체인 A → 체인 B의 wWL 발행 준비</p></div><span class="chain-badge">CHAIN A</span></div><div class="balance-grid"><div><span>내 네이티브 WL</span><strong id="balance-a">—</strong></div><div><span>Vault에 잠긴 WL</span><strong id="vault-balance">—</strong></div></div><form id="lock-form"><div class="two-fields"><div><label for="lock-amount">잠글 수량</label><div class="input-unit"><input id="lock-amount" data-testid="lock-amount" type="number" min="0" step="any" value="3" required><span>WL</span></div></div><div><label for="lock-recipient">체인 B 수신자</label><input id="lock-recipient" data-testid="lock-recipient" type="text" placeholder="0x…" required></div></div><button id="lock-button" data-testid="lock-button" class="button primary" disabled>WL 잠금 → 청구·실행 자동 <span>→</span></button></form><div class="card-foot" id="lock-next-step">잠금 확인 → 발행 청구 자동 등록 → 대기 후 자동 실행. 지갑의 WL 잔액에는 거래 수수료도 반영됩니다.</div></section>
+
+        <section class="card source-card"><div class="card-heading"><span class="step-marker">03</span><div><h2>wWL 소각 <span class="heading-en">BURN</span></h2><p>체인 B → 체인 A의 네이티브 WL 반환 준비</p></div><span class="chain-badge">CHAIN B</span></div><div class="balance-grid"><div><span>내 wWL</span><strong id="balance-b">—</strong></div><div><span>전체 wWL 발행량</span><strong id="wrapped-supply">—</strong></div></div><form id="burn-form"><div class="two-fields"><div><label for="burn-amount">소각할 수량</label><div class="input-unit"><input id="burn-amount" data-testid="burn-amount" type="number" min="0" step="any" value="1" required><span>wWL</span></div></div><div><label for="burn-recipient">체인 A 수신자</label><input id="burn-recipient" data-testid="burn-recipient" type="text" placeholder="0x…" required></div></div><button id="burn-button" data-testid="burn-button" class="button primary" disabled>wWL 소각 → 청구·실행 자동 <span>→</span></button></form><div class="card-foot">소각 확인 → 반환 청구 자동 등록 → 대기 후 Vault에서 WL 자동 반환.</div></section>
+      </div>
+
+      <section class="card claim-card"><div class="card-heading"><span class="step-marker">02/04</span><div><h2>기존 기록 수동 청구</h2><p>새 거래는 자동으로 이어집니다. 기존 미청구 기록은 여기서 선택해 직접 청구할 수 있습니다.</p></div></div><div class="claim-guidance"><strong id="claim-next-step" role="status">잠금 또는 소각 버튼을 누르면 브라우저가 청구 등록과 대기 후 실행까지 이어서 진행합니다.</strong><p id="unclaimed-summary">지갑을 연결하면 내 미청구 기록을 확인할 수 있습니다.</p></div><form id="claim-form"><div class="claim-select"><label for="source-select">원본 잠금·소각 기록</label><select id="source-select" data-testid="source-select"><option value="">아직 잠금·소각 기록이 없습니다</option></select></div><button id="submit-claim-button" data-testid="submit-claim-button" class="button primary" disabled>청구 등록 <span>→</span></button></form><div class="flow-strip"><span><b>1</b> WL 잠금</span><i>→</i><span><b>2</b> wWL 발행</span><i>→</i><span><b>3</b> wWL 소각</span><i>→</i><span><b>4</b> WL 반환</span></div><div class="card-foot">수동 처리: 청구 등록 → 감시 대기 → 청구 모니터에서 직접 실행 · 새 잠금·소각은 브라우저가 자동으로 이어갑니다.</div></section>
+
+      <section class="card" id="claims-section"><div class="section-heading"><div><h2>청구 모니터 <span id="pending-count" class="count-badge">0</span></h2><p>발행·반환 청구와 실행 가능 시점을 실시간으로 확인합니다.</p></div><span class="live-label"><span class="network-dot"></span> LIVE</span></div><div class="table-scroll"><table><thead><tr><th>청구 / 목적지</th><th>수량</th><th>수신자</th><th>상태</th><th>실행</th></tr></thead><tbody id="claims-body"><tr><td colspan="5" class="empty-state"><span>⇄</span>등록된 청구가 없습니다. 잠금 또는 소각 후 청구를 등록해 보세요.</td></tr></tbody></table></div></section>
+
+      <section class="test-card"><div><span class="test-label">CANCELLATION TEST</span><h2>근거 없는 발행·반환을 청구해 보기</h2><p>원본 기록이 없는 1 wWL 발행 또는 1 WL 반환 청구를 제출합니다. 감시 매크로가 잠금·소각 부재를 확인하면 취소 거래를 보냅니다.</p></div><div class="test-actions"><button id="bad-claim-button" data-testid="bad-claim-button" class="button test-button" disabled>부정 발행 테스트 <span>↗</span></button><button id="bad-unlock-button" data-testid="bad-unlock-button" class="button test-button" disabled>부정 반환 테스트 <span>↗</span></button></div></section>
+
+      <section class="card" id="activity-section"><div class="section-heading"><div><h2>실행 기록</h2><p>브라우저 지갑의 거래와 감시 매크로의 판정을 확인합니다.</p></div></div><div id="activity-list" class="activity-list"><div class="quiet">아직 실행 기록이 없습니다.</div></div></section>
+      <div id="notice" role="status" aria-live="polite" class="message hidden" data-error="false"></div>
+      <output id="tx-result" data-hash="" data-chain="" hidden></output>
+      <footer><span>WL LAB / 감시·취소 브리지</span><span>127.0.0.1 · LOCAL ASSETS ONLY</span></footer>
+    </main>
+  </div>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>

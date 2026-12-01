@@ -1,0 +1,17 @@
+{
+  "installedAt": "2026-12-01T03:57:39.245958+00:00",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b284c2bf57a05a19561508be649ab6e49b30e33ccb02ec228f7e3d1dde93373a"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "e40c86d535c0c11a1634374f87a5ca754656916cc891b48f68f75e16f662fd22"
+    },
+    {
+      "path": "tests/snapshots.test.mjs",
+      "sha256": "3707c51462f919afb3eb107b9206b9140c5e34ac218336cb01f194d3aeed8bbc"
+    }
+  ]
+}

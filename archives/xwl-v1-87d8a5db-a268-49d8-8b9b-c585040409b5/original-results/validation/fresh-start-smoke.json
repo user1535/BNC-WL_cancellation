@@ -1,0 +1,50 @@
+{
+  "result": "passed",
+  "scope": "fresh deployment, peer binding, initial state flush, watcher start; no asset actions",
+  "deploymentTransactions": 4,
+  "assetTransactions": 0,
+  "state": {
+    "sessionId": "f20fab0a-e9ff-41d8-a687-e4e1a525fa95",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0x51a6288cfc9b5e457433d680bd59b02c5040bc049b8a752837bbe24a6fa5289b",
+        "symbol": "xWL",
+        "runtimeCodeSha256": "16d85a61d8b043c67aeff018ff1bd5871e9c6ff59456b1613e4e327bc2d07c97",
+        "bindingTxHash": "0x8ca930a29f27eab193cef91024452468004fae7bc645e1b81d2aaf1aa120bf55",
+        "blockNumber": 28,
+        "timestamp": 1795671926,
+        "totalSupply": "0",
+        "vaultBalance": "0"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x91cf486100c47a20e6912b3b390906133e486bbde48f82b995a020a14813f867",
+        "symbol": "wWL",
+        "runtimeCodeSha256": "9f7306e61db11065d801686bca12a1558c95a8b1fc47e6b5201505ebc8380ed4",
+        "bindingTxHash": "0x1b27f26678393ebadae4753911d6a8d8120ec8dbd466641563babb98d06fe5cf",
+        "blockNumber": 28,
+        "timestamp": 1795671926,
+        "totalSupply": "0",
+        "vaultBalance": "0"
+      }
+    },
+    "burns": [],
+    "claims": [],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-11-26T05:45:26.911Z",
+      "lastError": null,
+      "cancelled": 0,
+      "pending": 0,
+      "checks": []
+    }
+  }
+}

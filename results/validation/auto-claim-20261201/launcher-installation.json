@@ -1,0 +1,6 @@
+{
+  "installedAt": "2026-12-01T03:55:47.873826+00:00",
+  "beforeSha256": "78dca64a93d525bd0d90c318d8977a282d9835bc5e45235b546649dedf223786",
+  "afterSha256": "9298ae4232f7b921459a54dc28849e9b692d2ab76088f64de80bef4697d97884",
+  "change": "Preflight complete snapshots; atomic15s checkpoint and previousgeneration; watcherfirst finalcheckpoint onstop."
+}

@@ -1,0 +1,665 @@
+{
+  "layout": {
+    "width": 1920,
+    "height": 1032,
+    "font_size": 44,
+    "max_width": 1380,
+    "bottom_margin": 36,
+    "padding_x": 20,
+    "padding_y": 10,
+    "line_height": 54,
+    "outline": 1.3,
+    "shadow": 0.6,
+    "corner_radius": 7,
+    "synthetic_bold_guard": 6
+  },
+  "font": {
+    "path": "/tmp/bnc-video-captions/fonts/NanumBarunGothic.ttf",
+    "family": "NanumBarunGothic",
+    "style": "Regular",
+    "sha256": "9b872773134e2e4d8c0b17021266786576db06c843ede0d0b523b214a450756c",
+    "synthetic_bold": true
+  },
+  "timing_policy": "Input final-video cue intervals preserved; absolute ASS centisecond rounding only.",
+  "timing_source": "Caller supplied. This builder performs no transcription or alignment.",
+  "listening_review": "not_performed",
+  "warnings": [],
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.24,
+      "end": 4.44,
+      "text": "지금 보시는 화면은 감시·취소 방식을 적용한 로컬 브리지입니다.",
+      "lines": [
+        "지금 보시는 화면은 감시·취소 방식을 적용한 로컬 브리지입니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "지금 보시는 화면은 감시·취소 방식을 적용한 로컬 브리지입니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1132,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1124,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        374.0,
+        922,
+        1546.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 8.33
+    },
+    {
+      "id": 2,
+      "start": 5.25,
+      "end": 11.44,
+      "text": "체인 A의 WL을 잠그고, 체인 B에서 같은 수량의 wWL을 발행합니다.",
+      "lines": [
+        "체인 A의 WL을 잠그고, 체인 B에서 같은 수량의 wWL을 발행합니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "체인 A의 WL을 잠그고, 체인 B에서 같은 수량의 wWL을 발행합니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1210,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1202,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        335.0,
+        922,
+        1585.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 6.46
+    },
+    {
+      "id": 3,
+      "start": 12.26,
+      "end": 14.48,
+      "text": "먼저 100 WL을 잠그겠습니다.",
+      "lines": [
+        "먼저 100 WL을 잠그겠습니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "먼저 100 WL을 잠그겠습니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 548,
+          "pillow_ink_box": [
+            -2,
+            1,
+            540,
+            46
+          ]
+        }
+      ],
+      "box_bounds": [
+        666.0,
+        922,
+        1254.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 8.11
+    },
+    {
+      "id": 4,
+      "start": 15.32,
+      "end": 20.46,
+      "text": "수신자를 지정하고 버튼을 누르면, WL이 체인 A의 Vault에 보관됩니다.",
+      "lines": [
+        "수신자를 지정하고 버튼을 누르면, WL이 체인 A의 Vault에 보관됩니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "수신자를 지정하고 버튼을 누르면, WL이 체인 A의 Vault에 보관됩니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1253,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1245,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        313.5,
+        922,
+        1606.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 8.17
+    },
+    {
+      "id": 5,
+      "start": 21.36,
+      "end": 26.98,
+      "text": "잠금 거래가 확인되면 브라우저가 발행 청구를 자동으로 등록합니다.",
+      "lines": [
+        "잠금 거래가 확인되면 브라우저가 발행 청구를 자동으로 등록합니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "잠금 거래가 확인되면 브라우저가 발행 청구를 자동으로 등록합니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1191,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1183,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        344.5,
+        922,
+        1575.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 6.41
+    },
+    {
+      "id": 6,
+      "start": 27.3,
+      "end": 35.46,
+      "text": "화면의 30초는 잘못된 청구를 발견하고 취소할 수 있도록 설정한 대기 시간입니다.",
+      "lines": [
+        "화면의 30초는 잘못된 청구를 발견하고",
+        "취소할 수 있도록 설정한 대기 시간입니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "화면의 30초는 잘못된 청구를 발견하고",
+          "anchor": [
+            960.0,
+            905.0
+          ],
+          "measured_width": 690,
+          "pillow_ink_box": [
+            -2,
+            1,
+            682,
+            47
+          ]
+        },
+        {
+          "text": "취소할 수 있도록 설정한 대기 시간입니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 740,
+          "pillow_ink_box": [
+            -2,
+            1,
+            732,
+            46
+          ]
+        }
+      ],
+      "box_bounds": [
+        570.0,
+        868,
+        1350.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 5.51
+    },
+    {
+      "id": 7,
+      "start": 36.2,
+      "end": 42.68,
+      "text": "이 동안 감시 서버는 원본 거래와 청구의 수량, 수신자를 대조합니다.",
+      "lines": [
+        "이 동안 감시 서버는 원본 거래와 청구의 수량, 수신자를 대조합니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "이 동안 감시 서버는 원본 거래와 청구의 수량, 수신자를 대조합니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1185,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1177,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        347.5,
+        922,
+        1572.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 5.86
+    },
+    {
+      "id": 8,
+      "start": 43.89,
+      "end": 50.38,
+      "text": "잘못된 청구에는 취소 거래를 보내며, 사용자 거래는 브라우저 지갑이 서명합니다.",
+      "lines": [
+        "잘못된 청구에는 취소 거래를 보내며,",
+        "사용자 거래는 브라우저 지갑이 서명합니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "잘못된 청구에는 취소 거래를 보내며,",
+          "anchor": [
+            960.0,
+            905.0
+          ],
+          "measured_width": 651,
+          "pillow_ink_box": [
+            -2,
+            1,
+            643,
+            47
+          ]
+        },
+        {
+          "text": "사용자 거래는 브라우저 지갑이 서명합니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 770,
+          "pillow_ink_box": [
+            -3,
+            1,
+            761,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        555.0,
+        868,
+        1365.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 6.78
+    },
+    {
+      "id": 9,
+      "start": 51.26,
+      "end": 55.46,
+      "text": "대기가 끝나면 발행이 자동 실행되어 100 wWL을 받습니다.",
+      "lines": [
+        "대기가 끝나면 발행이 자동 실행되어 100 wWL을 받습니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "대기가 끝나면 발행이 자동 실행되어 100 wWL을 받습니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1054,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1046,
+            46
+          ]
+        }
+      ],
+      "box_bounds": [
+        413.0,
+        922,
+        1507.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 8.1
+    },
+    {
+      "id": 10,
+      "start": 55.69,
+      "end": 62.32,
+      "text": "이제 이 중 50.5 wWL을 소각해, 원래 체인의 WL로 돌려받겠습니다.",
+      "lines": [
+        "이제 이 중 50.5 wWL을 소각해, 원래 체인의 WL로 돌려받겠습니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "이제 이 중 50.5 wWL을 소각해, 원래 체인의 WL로 돌려받겠습니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1205,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1197,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        337.5,
+        922,
+        1582.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 6.18
+    },
+    {
+      "id": 11,
+      "start": 63.21,
+      "end": 68.74,
+      "text": "소각이 확인되면 체인 A에 반환 청구가 자동으로 등록됩니다.",
+      "lines": [
+        "소각이 확인되면 체인 A에 반환 청구가 자동으로 등록됩니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "소각이 확인되면 체인 A에 반환 청구가 자동으로 등록됩니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1062,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1054,
+            46
+          ]
+        }
+      ],
+      "box_bounds": [
+        409.0,
+        922,
+        1511.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 5.97
+    },
+    {
+      "id": 12,
+      "start": 69.61,
+      "end": 77.3,
+      "text": "여기서도 30초를 기다린 뒤, 취소되지 않으면 브라우저가 반환 실행 거래까지 전송합니다.",
+      "lines": [
+        "여기서도 30초를 기다린 뒤, 취소되지 않으면",
+        "브라우저가 반환 실행 거래까지 전송합니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "여기서도 30초를 기다린 뒤, 취소되지 않으면",
+          "anchor": [
+            960.0,
+            905.0
+          ],
+          "measured_width": 791,
+          "pillow_ink_box": [
+            -2,
+            2,
+            783,
+            47
+          ]
+        },
+        {
+          "text": "브라우저가 반환 실행 거래까지 전송합니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 769,
+          "pillow_ink_box": [
+            -2,
+            1,
+            761,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        544.5,
+        868,
+        1375.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 6.37
+    },
+    {
+      "id": 13,
+      "start": 78.25,
+      "end": 83.6,
+      "text": "이 프로토타입은 감시 서버와 RPC를 신뢰하는 구조입니다.",
+      "lines": [
+        "이 프로토타입은 감시 서버와 RPC를 신뢰하는 구조입니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "이 프로토타입은 감시 서버와 RPC를 신뢰하는 구조입니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1026,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1018,
+            46
+          ]
+        }
+      ],
+      "box_bounds": [
+        427.0,
+        922,
+        1493.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 5.98
+    },
+    {
+      "id": 14,
+      "start": 84.66,
+      "end": 92.38,
+      "text": "부정 청구를 막으려면 서버가 대기 시간 안에 취소 거래를 보내고, 그 거래가 블록에 포함되어야 합니다.",
+      "lines": [
+        "부정 청구를 막으려면 서버가 대기 시간 안에 취소 거래를",
+        "보내고, 그 거래가 블록에 포함되어야 합니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "부정 청구를 막으려면 서버가 대기 시간 안에 취소 거래를",
+          "anchor": [
+            960.0,
+            905.0
+          ],
+          "measured_width": 992,
+          "pillow_ink_box": [
+            -2,
+            1,
+            984,
+            46
+          ]
+        },
+        {
+          "text": "보내고, 그 거래가 블록에 포함되어야 합니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 792,
+          "pillow_ink_box": [
+            -2,
+            1,
+            784,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        444.0,
+        868,
+        1476.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 7.38
+    },
+    {
+      "id": 15,
+      "start": 93.2,
+      "end": 97.56,
+      "text": "이제 반환이 완료되어, Vault에서 수신자에게 50.5 WL이 지급됩니다.",
+      "lines": [
+        "이제 반환이 완료되어, Vault에서 수신자에게 50.5 WL이 지급됩니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "이제 반환이 완료되어, Vault에서 수신자에게 50.5 WL이 지급됩니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1227,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1219,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        326.5,
+        922,
+        1593.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 9.63
+    },
+    {
+      "id": 16,
+      "start": 98.29,
+      "end": 102.84,
+      "text": "마지막으로 실제 잠금이나 소각이 없는 부정 청구를 넣어봅니다.",
+      "lines": [
+        "마지막으로 실제 잠금이나 소각이 없는 부정 청구를 넣어봅니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "마지막으로 실제 잠금이나 소각이 없는 부정 청구를 넣어봅니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 1113,
+          "pillow_ink_box": [
+            -2,
+            1,
+            1105,
+            47
+          ]
+        }
+      ],
+      "box_bounds": [
+        383.5,
+        922,
+        1536.5,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 7.47
+    },
+    {
+      "id": 17,
+      "start": 103.67,
+      "end": 109.92,
+      "text": "발행과 반환 청구 모두 감시 서버가 자동으로 취소하는 것을 확인할 수 있습니다.",
+      "lines": [
+        "발행과 반환 청구 모두 감시 서버가 자동으로",
+        "취소하는 것을 확인할 수 있습니다."
+      ],
+      "line_metrics": [
+        {
+          "text": "발행과 반환 청구 모두 감시 서버가 자동으로",
+          "anchor": [
+            960.0,
+            905.0
+          ],
+          "measured_width": 776,
+          "pillow_ink_box": [
+            -2,
+            1,
+            768,
+            46
+          ]
+        },
+        {
+          "text": "취소하는 것을 확인할 수 있습니다.",
+          "anchor": [
+            960.0,
+            959.0
+          ],
+          "measured_width": 612,
+          "pillow_ink_box": [
+            -2,
+            1,
+            604,
+            46
+          ]
+        }
+      ],
+      "box_bounds": [
+        552.0,
+        868,
+        1368.0,
+        996
+      ],
+      "center_x": 960.0,
+      "characters_per_second": 7.04
+    }
+  ]
+}

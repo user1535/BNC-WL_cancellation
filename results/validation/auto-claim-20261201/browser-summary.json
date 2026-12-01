@@ -1,0 +1,407 @@
+{
+  "startedAt": "2026-12-01T03:56:09.957Z",
+  "protocol": "professor-lock-mint-cancel-v2",
+  "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+  "accountIndex": 2,
+  "wallet": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+  "steps": [
+    {
+      "name": "lock-source",
+      "chain": "a",
+      "txHash": "0xd16e26e8bbd179dd346b0f9318c5abb86e0006a3909a3072ed3a31ad2a7a20bf",
+      "method": "lock",
+      "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockNumber": 25,
+      "gasFee": "74713549786447",
+      "receipt": "lock-source-receipt.json"
+    },
+    {
+      "name": "lock-claim",
+      "chain": "b",
+      "txHash": "0x8f8ccb44e19144320eb4b1a81793f1217f7d4162c8a10e4c56fcf54100592c07",
+      "method": "submitClaim",
+      "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockNumber": 26,
+      "gasFee": "169859754253056",
+      "receipt": "lock-claim-receipt.json"
+    },
+    {
+      "name": "lock-execute",
+      "chain": "b",
+      "txHash": "0xcffcee1702fbfa2668f027f993e051dde848fc7972a64588880ff8bb85e749cc",
+      "method": "executeClaim",
+      "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockNumber": 57,
+      "gasFee": "111412841169707",
+      "receipt": "lock-execute-receipt.json"
+    },
+    {
+      "name": "burn-source",
+      "chain": "b",
+      "txHash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec",
+      "method": "burn",
+      "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockNumber": 59,
+      "gasFee": "52558085560120",
+      "receipt": "burn-source-receipt.json"
+    },
+    {
+      "name": "burn-claim",
+      "chain": "a",
+      "txHash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c",
+      "method": "submitClaim",
+      "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockNumber": 60,
+      "gasFee": "164019774052633",
+      "receipt": "burn-claim-receipt.json"
+    },
+    {
+      "name": "burn-execute",
+      "chain": "a",
+      "txHash": "0xc3f00b5952054715f3bb06f799fc6140df2adc9b1900cf5e6c5103bd21f6453b",
+      "method": "executeClaim",
+      "from": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "blockNumber": 91,
+      "gasFee": "94170575567040",
+      "receipt": "burn-execute-receipt.json"
+    }
+  ],
+  "checks": [
+    {
+      "name": "lock-single-click-auto-claim-and-execute",
+      "passed": true,
+      "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+      "claimId": "0x4a7cf2f09a8544c83e43e4c8469b87bc4ec5f0d35a9ad7db5ab79f1cfd460f28",
+      "sourceTxHash": "0xd16e26e8bbd179dd346b0f9318c5abb86e0006a3909a3072ed3a31ad2a7a20bf",
+      "claimTxHash": "0x8f8ccb44e19144320eb4b1a81793f1217f7d4162c8a10e4c56fcf54100592c07",
+      "executeTxHash": "0xcffcee1702fbfa2668f027f993e051dde848fc7972a64588880ff8bb85e749cc",
+      "durationMilliseconds": 33704,
+      "sourceRecipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "amount": "1000000000000000000"
+    },
+    {
+      "name": "burn-single-click-auto-claim-and-execute",
+      "passed": true,
+      "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+      "claimId": "0xee7ed87a2d54e7a79f4ad18a5104533db9a2d3d0dcc3f1f843a283efab58ace0",
+      "sourceTxHash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec",
+      "claimTxHash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c",
+      "executeTxHash": "0xc3f00b5952054715f3bb06f799fc6140df2adc9b1900cf5e6c5103bd21f6453b",
+      "durationMilliseconds": 33105,
+      "sourceRecipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "amount": "1000000000000000000"
+    }
+  ],
+  "browserErrors": [],
+  "naturalChallengeWait": true,
+  "initialStatus": {
+    "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0xf4a24ea53f0c68f137e906b4db7557e86cccaaf9e8a58371488728fbcb7cb806",
+        "symbol": "WL",
+        "role": "vault",
+        "runtimeCodeSha256": "1c44dbefdfe78a229fa7c2a42652ed2265eae814465613160945ab9da186199d",
+        "bindingTxHash": "0x687363d589f346775632d50336b455e327f3f7b80ec4870416af304377d1b6df",
+        "blockNumber": 23,
+        "timestamp": 1796097372,
+        "vaultBalance": "0",
+        "totalLocked": "0",
+        "totalUnlocked": "0"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x21d0f79a9dac6fb4c83df8663d7cf53ebe3d7f74c03476766c7655a022961cc0",
+        "symbol": "wWL",
+        "role": "wrapped-token",
+        "runtimeCodeSha256": "716b8f2138d74e25c72f798a2718ef6a5d037392c84c0b4a2f0947992c193df5",
+        "bindingTxHash": "0xec6796df5ef28e96ba7b86f466544d636f2c8e97c14436a60b4257d29e5e5244",
+        "blockNumber": 22,
+        "timestamp": 1796097371,
+        "totalSupply": "0"
+      }
+    },
+    "sources": [],
+    "claims": [],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-12-01T03:56:12.521Z",
+      "lastError": null,
+      "cancelled": 0,
+      "pending": 0,
+      "checks": []
+    }
+  },
+  "accountABefore": {
+    "sources": [],
+    "claims": []
+  },
+  "nativeBalancesBefore": {
+    "a": "10000000000000000000000",
+    "b": "10000000000000000000000"
+  },
+  "wwlBalanceBefore": "0",
+  "secondTabDuringPending": {
+    "claimId": "0x4a7cf2f09a8544c83e43e4c8469b87bc4ec5f0d35a9ad7db5ab79f1cfd460f28",
+    "notice": "다른 탭에서 이 지갑의 거래를 진행 중입니다. 해당 탭이 완료된 뒤 이어가세요.",
+    "matchingClaims": 1
+  },
+  "reloadedWhileClaimPending": {
+    "claimId": "0x4a7cf2f09a8544c83e43e4c8469b87bc4ec5f0d35a9ad7db5ab79f1cfd460f28",
+    "chain": "b"
+  },
+  "nativeBalancesAfter": {
+    "a": "9999999667096100593880",
+    "b": "9999999666169319017117"
+  },
+  "gasFees": {
+    "a": "332903899406120",
+    "b": "333830680982883"
+  },
+  "browserSubmissions": [
+    {
+      "chain": "a",
+      "txHash": "0xd16e26e8bbd179dd346b0f9318c5abb86e0006a3909a3072ed3a31ad2a7a20bf"
+    },
+    {
+      "chain": "b",
+      "txHash": "0x8f8ccb44e19144320eb4b1a81793f1217f7d4162c8a10e4c56fcf54100592c07"
+    },
+    {
+      "chain": "b",
+      "txHash": "0xcffcee1702fbfa2668f027f993e051dde848fc7972a64588880ff8bb85e749cc"
+    },
+    {
+      "chain": "b",
+      "txHash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec"
+    },
+    {
+      "chain": "a",
+      "txHash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c"
+    },
+    {
+      "chain": "a",
+      "txHash": "0xc3f00b5952054715f3bb06f799fc6140df2adc9b1900cf5e6c5103bd21f6453b"
+    }
+  ],
+  "finalStatus": {
+    "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0xf4a24ea53f0c68f137e906b4db7557e86cccaaf9e8a58371488728fbcb7cb806",
+        "symbol": "WL",
+        "role": "vault",
+        "runtimeCodeSha256": "1c44dbefdfe78a229fa7c2a42652ed2265eae814465613160945ab9da186199d",
+        "bindingTxHash": "0x687363d589f346775632d50336b455e327f3f7b80ec4870416af304377d1b6df",
+        "blockNumber": 91,
+        "timestamp": 1796097440,
+        "vaultBalance": "0",
+        "totalLocked": "1000000000000000000",
+        "totalUnlocked": "1000000000000000000"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x21d0f79a9dac6fb4c83df8663d7cf53ebe3d7f74c03476766c7655a022961cc0",
+        "symbol": "wWL",
+        "role": "wrapped-token",
+        "runtimeCodeSha256": "716b8f2138d74e25c72f798a2718ef6a5d037392c84c0b4a2f0947992c193df5",
+        "bindingTxHash": "0xec6796df5ef28e96ba7b86f466544d636f2c8e97c14436a60b4257d29e5e5244",
+        "blockNumber": 90,
+        "timestamp": 1796097439,
+        "totalSupply": "0"
+      }
+    },
+    "sources": [
+      {
+        "chain": "a",
+        "kind": "lock",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "nonce": "1",
+        "sender": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "recipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "amount": "1000000000000000000",
+        "destinationChain": 31338,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0xd16e26e8bbd179dd346b0f9318c5abb86e0006a3909a3072ed3a31ad2a7a20bf",
+        "blockNumber": 25,
+        "blockHash": "0xfeda8e6d14e632e212cd567353d309d87cf08581591295894665fdaa119334f8"
+      },
+      {
+        "chain": "b",
+        "kind": "burn",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "nonce": "1",
+        "sender": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "recipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "amount": "1000000000000000000",
+        "destinationChain": 31337,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec",
+        "blockNumber": 59,
+        "blockHash": "0xc1e0e0e712c1c824214e6c0979c2d3b02369bb64a7a62290f75be0c09dd2e55c"
+      }
+    ],
+    "claims": [
+      {
+        "chain": "a",
+        "action": "unlock",
+        "claimId": "0xee7ed87a2d54e7a79f4ad18a5104533db9a2d3d0dcc3f1f843a283efab58ace0",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "sourceNonce": "1",
+        "recipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "amount": "1000000000000000000",
+        "executeAfter": 1796097439,
+        "status": 3,
+        "consumed": true,
+        "txHash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c",
+        "cancelTxHash": null,
+        "executeTxHash": "0xc3f00b5952054715f3bb06f799fc6140df2adc9b1900cf5e6c5103bd21f6453b"
+      },
+      {
+        "chain": "b",
+        "action": "mint",
+        "claimId": "0x4a7cf2f09a8544c83e43e4c8469b87bc4ec5f0d35a9ad7db5ab79f1cfd460f28",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "sourceNonce": "1",
+        "recipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+        "amount": "1000000000000000000",
+        "executeAfter": 1796097405,
+        "status": 3,
+        "consumed": true,
+        "txHash": "0x8f8ccb44e19144320eb4b1a81793f1217f7d4162c8a10e4c56fcf54100592c07",
+        "cancelTxHash": null,
+        "executeTxHash": "0xcffcee1702fbfa2668f027f993e051dde848fc7972a64588880ff8bb85e749cc"
+      }
+    ],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-12-01T03:57:20.581Z",
+      "lastError": null,
+      "cancelled": 0,
+      "pending": 0,
+      "checks": [
+        {
+          "time": "2026-12-01T03:56:16.082Z",
+          "chain": "b",
+          "claimId": "0x4a7cf2f09a8544c83e43e4c8469b87bc4ec5f0d35a9ad7db5ab79f1cfd460f28",
+          "decision": "valid",
+          "reason": "source-lock-matches",
+          "txHash": null
+        },
+        {
+          "time": "2026-12-01T03:56:49.625Z",
+          "chain": "a",
+          "claimId": "0xee7ed87a2d54e7a79f4ad18a5104533db9a2d3d0dcc3f1f843a283efab58ace0",
+          "decision": "waiting",
+          "reason": "waiting-for-two-source-blocks",
+          "txHash": null
+        },
+        {
+          "time": "2026-12-01T03:56:50.117Z",
+          "chain": "a",
+          "claimId": "0xee7ed87a2d54e7a79f4ad18a5104533db9a2d3d0dcc3f1f843a283efab58ace0",
+          "decision": "valid",
+          "reason": "source-burn-matches",
+          "txHash": null
+        }
+      ]
+    }
+  },
+  "accountAAfter": {
+    "sources": [],
+    "claims": []
+  },
+  "accountAObservedChange": false,
+  "accountAObservation": "Account A may act independently. Every captured transaction is one of the six fixture 2 transactions targeting its two new source IDs.",
+  "globalObservedDeltas": {
+    "vaultBalance": "0",
+    "wwlSupply": "0"
+  },
+  "finalAutoFlow": {
+    "version": 1,
+    "id": "b31caab0-14c2-4121-97bb-991c63b6a448",
+    "protocol": "professor-lock-mint-cancel-v2",
+    "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+    "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "kind": "burn",
+    "sourceChain": "b",
+    "destinationChain": "a",
+    "bridges": {
+      "a": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "b": "0x5FbDB2315678afecb367f032d93F642f64180aa3"
+    },
+    "recipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+    "amount": "1000000000000000000",
+    "autoExecute": true,
+    "stage": "done",
+    "status": "done",
+    "createdAt": "2026-12-01T03:56:47.625Z",
+    "updatedAt": "2026-12-01T03:57:20.649Z",
+    "error": null,
+    "sourceTx": {
+      "chain": "b",
+      "nonce": 2,
+      "raw": "0x02f8b1827a6a02843b9aca00843baa1d8082f2b7945fbdb2315678afecb367f032d93f642f64180aa380b844fcd3533c0000000000000000000000000000000000000000000000000de0b6b3a76400000000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bcc001a0e02194fb4501867304506710039e1a71f269e890d9a587070f2eae9ca5cd9cb2a030a38c13aab68625cc04a1ca8b061cb147aa5a2dcb6d4b31e871726a3d3bd74c",
+      "hash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec",
+      "notified": true,
+      "attempted": true,
+      "blockNumber": 59,
+      "blockHash": "0xc1e0e0e712c1c824214e6c0979c2d3b02369bb64a7a62290f75be0c09dd2e55c"
+    },
+    "sourceEvent": {
+      "chain": "b",
+      "kind": "burn",
+      "nonce": "1",
+      "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+      "recipient": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "amount": "1000000000000000000",
+      "txHash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec",
+      "blockNumber": 59
+    },
+    "claimId": "0xee7ed87a2d54e7a79f4ad18a5104533db9a2d3d0dcc3f1f843a283efab58ace0",
+    "claimTx": {
+      "chain": "a",
+      "nonce": 1,
+      "raw": "0x02f8d2827a6901843b9aca00843ba8247883028075945fbdb2315678afecb367f032d93f642f64180aa380b864f0ba348e00000000000000000000000000000000000000000000000000000000000000010000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc0000000000000000000000000000000000000000000000000de0b6b3a7640000c080a0b0b70f361f3a732bc9a4d24093869d3b6b7a154d667d4a76bc9afe2fc4ebe8bda05ece2c03fb9453fbab9b8574b9c666463b65327e1ba39b163b151a1421c7bcfa",
+      "hash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c",
+      "notified": true,
+      "attempted": true,
+      "blockNumber": 60,
+      "blockHash": "0x75849fe41779b4c30e68a1a31693b72b9ab7d8f0bac13043a7b22d9b79f24d77"
+    },
+    "existingClaimTxHash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c",
+    "executeAfter": 1796097439,
+    "remaining": 0,
+    "executeTx": {
+      "chain": "a",
+      "nonce": 2,
+      "raw": "0x02f891827a6902843b9aca00843b9b00928301c626945fbdb2315678afecb367f032d93f642f64180aa380a4b432b061ee7ed87a2d54e7a79f4ad18a5104533db9a2d3d0dcc3f1f843a283efab58ace0c001a0cd841b6fcd95c1788cfc0526332f067d77caa40f085ed49f3144c325e2237e22a05c7d6fbff5b07f12c44063f406bc33d477c5e86a7409b5a3557a944a6b39da8b",
+      "hash": "0xc3f00b5952054715f3bb06f799fc6140df2adc9b1900cf5e6c5103bd21f6453b",
+      "notified": true,
+      "attempted": true,
+      "blockNumber": 91,
+      "blockHash": "0x54af981d08e6965584ee960cd3bd7779757a9e5c52c731fcddb58e4930b9b030"
+    },
+    "explanation": "네이티브 WL 반환 완료. 수신자 지갑으로 지급되었습니다."
+  },
+  "result": "passed",
+  "browserSignedTransactions": 6,
+  "manualActionClicks": 2,
+  "finishedAt": "2026-12-01T03:57:21.175Z"
+}

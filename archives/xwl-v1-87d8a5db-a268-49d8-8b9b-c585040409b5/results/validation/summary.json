@@ -1,0 +1,66 @@
+{
+  "completedAt": "2026-11-26T05:51:17.419773+00:00",
+  "result": "passed",
+  "project": "/home/gangryun/BNC-WL-cancellation",
+  "protocol": "professor-monitor-cancel-v1",
+  "ui": "http://127.0.0.1:8680/",
+  "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+  "contractTestsPassed": 18,
+  "browserSignedUserTransactions": 9,
+  "automaticallySubmittedCancellationTransactions": 1,
+  "restartPreservedReceipts": 10,
+  "restartAssetTransactions": 0,
+  "completedBrowserValidationRerun": {
+    "result": "skipped-completed",
+    "transactionsSubmitted": 0
+  },
+  "chainIds": [
+    31337,
+    31338
+  ],
+  "challengeSeconds": 30,
+  "trustedRPCSourceConfirmations": 2,
+  "final": {
+    "vault": "0",
+    "xwlSupply": "0",
+    "wwlSupply": "0",
+    "pendingClaims": 0,
+    "burns": 2,
+    "executedClaims": 2,
+    "cancelledClaims": 1,
+    "watcherRunning": true
+  },
+  "originalProject": {
+    "checkedAt": "2026-11-26T05:51:17.402598+00:00",
+    "originalProject": "/home/gangryun/BNC-WL",
+    "filesChecked": 128,
+    "hashSizeMtimeUnchanged": true,
+    "changes": [],
+    "protectedHistoricalFiles": 73
+  },
+  "independentFolderAndRuntime": true,
+  "risc0Proofs": 0,
+  "externalDeployment": false,
+  "realAssets": false,
+  "operatorApprovalSignatures": false,
+  "sourceConsensusAuthenticated": false,
+  "limitations": [
+    "trusted local RPC and canceller",
+    "uncancelled invalid claims can execute after the challenge period",
+    "canceller may censor valid claims",
+    "public Anvil fixture wallets only",
+    "no independent source consensus/finality verification",
+    "normal restart preserves blocks/receipts/current state; arbitrary historical account-state calls are not promised"
+  ],
+  "evidence": {
+    "browser": "browser-summary.json",
+    "restart": "restart-summary.json",
+    "freshStartup": "fresh-start-smoke.json",
+    "contracts": "../../contracts/test-results.json",
+    "preservation": "original-project-preservation.json",
+    "health": "final-health.json",
+    "sourceHashes": "source-sha256.json",
+    "desktop": "restored-desktop.png",
+    "mobile": "restored-mobile.png"
+  }
+}

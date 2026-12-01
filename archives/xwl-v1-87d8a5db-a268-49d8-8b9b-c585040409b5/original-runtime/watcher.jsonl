@@ -1,0 +1,4 @@
+{"time":"2026-11-26T05:37:28.627Z","chain":"b","claimId":"0x1fdb53be714e15af2d3e47a6ea4d7c128527772a77a47abc874c164f3f7ed0bd","decision":"valid","reason":"source-burn-matches","txHash":null}
+{"time":"2026-11-26T05:38:01.715Z","chain":"a","claimId":"0xa8edde344b78bd1c4c1692d9e8e8119ef0751fecb716fc33d4f574eba8eea3fd","decision":"valid","reason":"source-burn-matches","txHash":null}
+{"time":"2026-11-26T05:38:34.810Z","chain":"b","claimId":"0x95f3b811056e9421dfbb03870353a2d77819eecb88aebae9c3024fc02f27982d","decision":"cancel-sent","reason":"source-burn-not-found","txHash":"0xa6a97ae26a455c9de89347bfc92bce507b5460e32aa845524977a05bf0e31788"}
+{"time":"2026-11-26T05:38:35.726Z","chain":"b","claimId":"0x95f3b811056e9421dfbb03870353a2d77819eecb88aebae9c3024fc02f27982d","decision":"cancelled","reason":"source-burn-not-found","txHash":"0xa6a97ae26a455c9de89347bfc92bce507b5460e32aa845524977a05bf0e31788"}

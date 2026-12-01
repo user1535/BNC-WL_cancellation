@@ -1,0 +1,1 @@
+Read-only restart check initially failed only at font loading: Chromium rejected NanumGothic.ttf zero-length TSI3 table. No transactions were submitted. Replaced with the unmodified NanumBarunGothic.ttf from the same OFL-licensed package.

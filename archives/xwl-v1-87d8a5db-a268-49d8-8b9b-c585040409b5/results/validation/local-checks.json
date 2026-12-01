@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-11-26T05:46:15.036Z",
+  "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+  "protocol": "professor-monitor-cancel-v1",
+  "ui": "http://127.0.0.1:8680",
+  "challengeSeconds": 30,
+  "watcher": {
+    "running": true,
+    "canceller": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+    "cancelled": 1,
+    "pending": 0
+  },
+  "accounting": {
+    "vault": "0",
+    "xwl": "0",
+    "wwl": "0",
+    "outstanding": "0",
+    "conserved": true
+  },
+  "burns": 2,
+  "claims": 3,
+  "transactionsSubmitted": 0
+}

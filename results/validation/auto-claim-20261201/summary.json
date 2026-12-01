@@ -1,0 +1,81 @@
+{
+  "result": "passed",
+  "completedAt": "2026-12-01T04:00:07.309608+00:00",
+  "protocol": "professor-lock-mint-cancel-v2",
+  "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+  "ui": "http://127.0.0.1:8680/",
+  "scope": "Browser Lock/Burn -> exact confirmed source event -> submitClaim -> destination challenge timestamp -> executeClaim",
+  "browserWalletTransactions": 6,
+  "manualAssetActionClicks": 2,
+  "fixtureAccountIndex": 2,
+  "challengeSeconds": 30,
+  "unitTests": {
+    "automation": 28,
+    "snapshotPersistence": 7,
+    "allPassed": true
+  },
+  "browser": {
+    "result": "passed",
+    "reloadDuringPendingClaim": true,
+    "sameWalletSecondTabNoDuplicate": true,
+    "errors": [],
+    "gasFees": {
+      "a": "332903899406120",
+      "b": "333830680982883"
+    }
+  },
+  "restart": {
+    "result": "passed",
+    "exactReceiptsPreserved": 6,
+    "transactionsSubmitted": 0
+  },
+  "accounting": {
+    "vault": "0",
+    "wwl": "0",
+    "outstanding": "0",
+    "totalLocked": "1000000000000000000",
+    "totalUnlocked": "1000000000000000000",
+    "conserved": true
+  },
+  "watcher": {
+    "running": true,
+    "canceller": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+    "cancelled": 0,
+    "pending": 0
+  },
+  "serverAssetTransactionsAdded": 0,
+  "contractBytecodeChanged": false,
+  "previousSession": {
+    "id": "6dd00c29-50e6-4962-93b9-c548a03f5f28",
+    "archive": "archives/damaged-native-v2-6dd00c29-20261201",
+    "damagedSnapshotPreserved": true,
+    "userAuthorizedFreshSession": true,
+    "assetsMigrated": false,
+    "historicalReceiptsRelabelled": false,
+    "exactOldChainRestored": false
+  },
+  "historicalPreservation": {
+    "historicalValidationFiles": 33,
+    "historicalArchiveFiles": 114,
+    "damagedRuntimeFiles": 11
+  },
+  "sourceSha256": {
+    "web/auto-claim.mjs": "4e9555571894dc1dda7dd538c96110062b626f18bed1849c50785e57f3591fff",
+    "web/app.mjs": "aa86bc65d0a8d7b3bd5a2ac765848a27cf0991f9f53ec471a231d94ba4b8a09b",
+    "web/index.html": "d759a5ac9a2b3cdca9b5a2751205efe2b6f27826af776ced700c56317cc83cda",
+    "web/style.css": "4a1b78470615ed63c9565160de90beca85187ca74e7f2d7793a4b6db7b5f7eaa",
+    "scripts/start.mjs": "9298ae4232f7b921459a54dc28849e9b692d2ab76088f64de80bef4697d97884",
+    "tests/auto-claim.test.mjs": "b3f60fdcb06e3104b2066b82884b3129c7b2214d49102c2f5e6ccbec3d083a0c",
+    "tests/snapshots.test.mjs": "3707c51462f919afb3eb107b9206b9140c5e34ac218336cb01f194d3aeed8bbc",
+    "tests/auto-claim-browser.mjs": "37dac492ee6ac8955b3f54895cc8760433375b9c3fd1655a5a2ba89921b2d99c",
+    "tests/auto-claim-resume.mjs": "4d0d24bdcc11c906db5cfab11dcac98a472c594bb3c22af15c10b4d26b48ee8b",
+    "README.md": "0fd18c30865841a7b84ec261d70563d4e2a69b9bcc4d0d084d30ca9ee8e3d484",
+    "AGENTS.md": "e40c86d535c0c11a1634374f87a5ca754656916cc891b48f68f75e16f662fd22"
+  },
+  "limitations": [
+    "Local public Anvil fixture wallets only.",
+    "Browser must remain open, or reconnect the same browser wallet to resume its stored flow.",
+    "Server only submits cancellation transactions; trusted watcher/RPC model unchanged.",
+    "A forced stop may lose chain changes since the last 15-second checkpoint; exact old damaged B chain was not recovered."
+  ]
+}

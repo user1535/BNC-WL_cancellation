@@ -1,0 +1,93 @@
+{
+  "source": "/home/gangryun/BNC-WL-cancellation/results/narration-20261201/wl-bridge-korean-narration.mp4",
+  "output": "/home/gangryun/BNC-WL-cancellation/results/narration-20261201/wl-bridge-korean-captioned.mp4",
+  "source_metadata": {
+    "duration": 110.48,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "start_seconds": 0.066,
+        "duration_seconds": 110.34916666666666,
+        "frames": 1303,
+        "width": 1920,
+        "height": 1032,
+        "sample_rate": null
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "start_seconds": 0,
+        "duration_seconds": 110.48,
+        "frames": 5180,
+        "width": null,
+        "height": null,
+        "sample_rate": 48000
+      }
+    ]
+  },
+  "output_metadata": {
+    "duration": 110.48,
+    "streams": [
+      {
+        "type": "video",
+        "codec": "h264",
+        "start_seconds": 0,
+        "duration_seconds": 110.46666666666667,
+        "frames": 3314,
+        "width": 1920,
+        "height": 1032,
+        "sample_rate": null
+      },
+      {
+        "type": "audio",
+        "codec": "aac",
+        "start_seconds": 0,
+        "duration_seconds": 110.48,
+        "frames": 5180,
+        "width": null,
+        "height": null,
+        "sample_rate": 48000
+      }
+    ]
+  },
+  "source_audio_packet_hash": "1739f60f0b275b5eadf20fcc10fe7548546649d2bb371c7cfdf4af02ce9b6fde",
+  "output_audio_packet_hash": "1739f60f0b275b5eadf20fcc10fe7548546649d2bb371c7cfdf4af02ce9b6fde",
+  "listening_review": "not_performed",
+  "timing_verification": "Local acoustic alignment with known spoken script; raw ASR retained separately; no claim of independent pronunciation verification",
+  "visual_review_times": [
+    2,
+    59,
+    88,
+    95,
+    108,
+    109.5
+  ],
+  "full_decode": {
+    "exit_code": 0,
+    "stderr": ""
+  },
+  "caption_checks": {
+    "cue_count": 17,
+    "max_lines": 2,
+    "max_characters_per_second": 9.63,
+    "min_duration": 2.2200000000000006,
+    "max_right_edge": 1606.5,
+    "warnings": [],
+    "overlaps": 0
+  },
+  "output_sha256": "b06a62a486fd28daf1cdf3a57a2d10cfd40ca39b80c3aa82120aa863ead48ea9",
+  "visual_review": {
+    "performed": true,
+    "frames": [
+      2,
+      59,
+      88,
+      95,
+      108,
+      109.5
+    ],
+    "findings": "Korean glyphs, line bounds, values and final sentence legible; no clipped caption text; bottom-right test controls visible"
+  },
+  "voice_regenerated_for_captions": false
+}

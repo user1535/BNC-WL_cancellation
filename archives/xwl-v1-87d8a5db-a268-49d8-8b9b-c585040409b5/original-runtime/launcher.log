@@ -1,0 +1,4 @@
+Resuming session 87d8a5db-a268-49d8-8b9b-c585040409b5; no redeployment.
+Local cancellation demo: http://127.0.0.1:8680/
+Challenge 30s; watcher submits cancellation transactions with 0xa0Ee7A142d267C1f36714E4a8F75612F20a79720
+Ctrl+C saves both local chains and stops the watcher.

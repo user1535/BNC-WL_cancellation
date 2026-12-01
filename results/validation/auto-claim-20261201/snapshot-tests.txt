@@ -1,0 +1,15 @@
+✔ reject empty, invalid JSON, and incomplete snapshot structures (6.498304ms)
+✔ atomic replacement retains the previous complete generation (1183.043491ms)
+✔ corrupt new snapshot leaves both active and previous files unchanged (655.549254ms)
+✔ invalid second-chain dump is rejected before either active file changes (2120.779302ms)
+✔ concurrent checkpoint requests share one nonoverlapping dump per chain (304.286139ms)
+✔ RPC gzip and plain hex JSON both decode into complete state files (158.792871ms)
+✔ failed atomic rename preserves the active generation and removes temporary output (162.322521ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4601.556298

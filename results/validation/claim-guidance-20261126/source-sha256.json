@@ -1,0 +1,6 @@
+{
+  "web/index.html": "94b047a6fe1dbe29bce780b418b0900007106d1be816b114bb2afa89272273d3",
+  "web/app.mjs": "dbd3bbd1612e083f2fb9b6ae07f42d902ec970e02e859402d4d926cfcbf3f2e4",
+  "web/style.css": "6e000b2fdcddac840f4a4a808026f2c8469ddaed2a98d6adff49fab1eb15b6ca",
+  "tests/claim-guidance.mjs": "dc5406cbaf0d78c524c50ba220940e84cd07a15ed1f8cf3921c2395b4c035127"
+}

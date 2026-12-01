@@ -1,0 +1,69 @@
+{
+  "archivedAt": "2026-12-01T03:54:21.007958+00:00",
+  "sessionId": "6dd00c29-50e6-4962-93b9-c548a03f5f28",
+  "userAuthorizedFreshSession": true,
+  "reason": "Server offline. A JSON truncated mid-block; B snapshot is zero bytes. No complete v2 B snapshot found.",
+  "aObservedAccountState": {
+    "vaultBalance": "5000000000000000000",
+    "totalLocked": "9000000000000000000",
+    "totalUnlocked": "4000000000000000000"
+  },
+  "restoration": "None. Damaged bytes preserved exactly. Fresh local session will not migrate or reconstruct old assets or receipts.",
+  "files": {
+    "runtime/watcher.jsonl": {
+      "sha256": "341426fe8a918a63115347ce9f2b46a652586d9aee176f9b32c429289cff3ced",
+      "size": 2527,
+      "mtimeNs": 1795674315153500888
+    },
+    "runtime/launcher.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1795673181701527250
+    },
+    "runtime/launcher.pid": {
+      "sha256": "c7e44473a3dd5206068c13eb5d9a38f3b68821b37e98d3441e2fe1d0b43b913e",
+      "size": 6,
+      "mtimeNs": 1795673181957269640
+    },
+    "runtime/b-state.json": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1796096164448260328
+    },
+    "runtime/a-state.json": {
+      "sha256": "98e347cfb1a7bfdcd7abf74ed86c5258c1ecabd1d0de9c1fcf405680fbf5cd7a",
+      "size": 376877056,
+      "mtimeNs": 1796096187358221345
+    },
+    "runtime/a-anvil.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1795673059739062193
+    },
+    "runtime/session.json": {
+      "sha256": "8160c11c22ad05def8c7bf086b8487e52d8e98aac1801b7d38d54bb78ec39d9d",
+      "size": 1436,
+      "mtimeNs": 1795673063018436792
+    },
+    "runtime/watcher.log": {
+      "sha256": "ee2c1ad9bb3218a890c8b847f2ccc36a86357284c78129bdfef4e2c64996f375",
+      "size": 2619,
+      "mtimeNs": 1795674315208568944
+    },
+    "runtime/b-anvil.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1795673059906846817
+    },
+    "runtime/launcher.log": {
+      "sha256": "0e207c9f6d58e253e8dd16142709c7611ee09474b77498be4265497c4e2db19e",
+      "size": 535,
+      "mtimeNs": 1795673182420779699
+    },
+    "runtime/control-token": {
+      "sha256": "44e20d1e295abd19f97e302c8223c791b6f8e10a77a427476a390efcd722d9cf",
+      "size": 65,
+      "mtimeNs": 1795673181957269640
+    }
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "protocol": "professor-monitor-cancel-v1",
+  "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+  "reason": "User replaced xWL flow with native WL lock-mint-burn-unlock; old state preserved without asset migration",
+  "vaultBalanceWei": "3000000000000000000",
+  "assetTransactionsDuringArchive": 0,
+  "files": {
+    ".gitignore": {
+      "sha256": "b5c3e823160212a452f22b7b899e6277721caf5bfc3c2e349caba6fecdf394d9",
+      "size": 63,
+      "mtimeNs": 1795670919959465544
+    },
+    "AGENTS.md": {
+      "sha256": "a50cf6241da64256649608592c654d17ddfbb68227252cce61812eea7872e864",
+      "size": 1039,
+      "mtimeNs": 1795670919895413354
+    },
+    "README.md": {
+      "sha256": "624b8216fa7d2cf96c7751777574d8214a09ba422c1c856f9d15ce5b142e376b",
+      "size": 12003,
+      "mtimeNs": 1795672277399005871
+    },
+    "contracts/cache/solidity-files-cache.json": {
+      "sha256": "d8f7f043366d5ff8a9f06142ebba2a0e510a774cf487e91fdf1c2f0403bb2948",
+      "size": 1964,
+      "mtimeNs": 1795672196206446334
+    },
+    "contracts/cache/test-failures": {
+      "sha256": "6ac51ddd853de351c4d2e87f4341952326cdd316580c2855cfb9b642d792fced",
+      "size": 41,
+      "mtimeNs": 1795670974620930138
+    },
+    "contracts/foundry.toml": {
+      "sha256": "428befe065b02ce5f65bd0737ca1ac735d8a1421851b06d5690de50b1b8b435a",
+      "size": 149,
+      "mtimeNs": 1795670867400365681
+    },
+    "contracts/out/OptimisticBridge.sol/OptimisticBridge.json": {
+      "sha256": "d15f813f5f16518e6137ba9f38b951d45900538325378662cd1686f99df6c9dc",
+      "size": 76321,
+      "mtimeNs": 1795671007970751168
+    },
+    "contracts/out/OptimisticBridge.t.sol/OptimisticBridgeTest.json": {
+      "sha256": "4166776dc9a95f7c9cebb2ab7757f388ca41c99bc7572fb6fc6fb6486bb9db79",
+      "size": 171506,
+      "mtimeNs": 1795671007978750174
+    },
+    "contracts/out/OptimisticBridge.t.sol/ReenteringRecipient.json": {
+      "sha256": "4697aaebefcc277ffa65e1a94c284b5ddea33e773ff42ddb60ffadce3b8c77b4",
+      "size": 9512,
+      "mtimeNs": 1795671007978750174
+    },
+    "contracts/out/OptimisticBridge.t.sol/RejectingRecipient.json": {
+      "sha256": "0cbfd41a5c0a668e47ea62263b800ba99d25cc61f83c64d7c389b09c98f9a9cc",
+      "size": 6723,
+      "mtimeNs": 1795671007978750174
+    },
+    "contracts/out/OptimisticBridge.t.sol/Vm.json": {
+      "sha256": "24eca59c9f07fab4ccb29f6a1dce9520e5340864056c190d2d31bda784a5718e",
+      "size": 6268,
+      "mtimeNs": 1795671007978750174
+    },
+    "contracts/out/build-info/e0e781b273f6b78d.json": {
+      "sha256": "eeeac8238dab53f27eadc81400968c12ff7a23d0a07c236ca5a860dffe756f2a",
+      "size": 134,
+      "mtimeNs": 1795671007978750174
+    },
+    "contracts/src/OptimisticBridge.sol": {
+      "sha256": "856bf136fc3db2bfd239ef7ea86023385bcae5c8439a452560cf11c45fb7ae8c",
+      "size": 8118,
+      "mtimeNs": 1795671007034867458
+    },
+    "contracts/test/OptimisticBridge.t.sol": {
+      "sha256": "ddaefe1534c920a6f5c68ada6ba3d8a781daddd4f469b29d1a550e0dd3433d02",
+      "size": 13968,
+      "mtimeNs": 1795671007034867458
+    },
+    "contracts/test-results.json": {
+      "sha256": "c184cd691ae6a002e9b6a6ba318429d4200f52525afd7113f93df1e276865b98",
+      "size": 4963,
+      "mtimeNs": 1795671008058727767
+    },
+    "results/validation/browser-complete.png": {
+      "sha256": "d88cac78b709a6afce510d29bbe0cf383731f0eea51a94b48c156c68c4464d22",
+      "size": 179365,
+      "mtimeNs": 1795671516181338043
+    },
+    "results/validation/browser-initial.png": {
+      "sha256": "1c4cf913608bf70a312846b175e945458270a36b3ecfddf5d31d3c0e0c6382f4",
+      "size": 79845,
+      "mtimeNs": 1795671443777603477
+    },
+    "results/validation/browser-mobile.png": {
+      "sha256": "0b73777ce027248571bc2a961c1149455743933fb8d71124f78a3353ae0d96da",
+      "size": 155029,
+      "mtimeNs": 1795671516349301478
+    },
+    "results/validation/browser-summary.json": {
+      "sha256": "825ba3d31eb3900a58cbd890e8f335749fa485a9e70568d7af6e6412fe1760d3",
+      "size": 12644,
+      "mtimeNs": 1795671516353300607
+    },
+    "results/validation/burn-1-wwl-receipt.json": {
+      "sha256": "a3d27efa618b53d8d9f38e4fc530291f15cd175ab40cd86c2cd66ab8de800281",
+      "size": 2879,
+      "mtimeNs": 1795671480818697684
+    },
+    "results/validation/burn-1-xwl-receipt.json": {
+      "sha256": "2d0a74e88ac5f187171987405e0bca4d565db203a873ce6062eebbca74ba43a0",
+      "size": 2879,
+      "mtimeNs": 1795671445274334537
+    },
+    "results/validation/deposit-3-wl-receipt.json": {
+      "sha256": "b4c83f4d9af944c2ba68484cbd4f6c3d67fd5b7f64eda78da570e9633c0a2c64",
+      "size": 1859,
+      "mtimeNs": 1795671444535955411
+    },
+    "results/validation/execute-forward-claim-receipt.json": {
+      "sha256": "eb63bf869d3522ed9ef5b12349bdfe850160d9a99807894be4dab40da67f4100",
+      "size": 2689,
+      "mtimeNs": 1795671479635558071
+    },
+    "results/validation/execute-return-claim-receipt.json": {
+      "sha256": "f9c4e9b9be04906aa5c65d028dd5259349cb40b938e6237c03b969eb2308b750",
+      "size": 2689,
+      "mtimeNs": 1795671512462948415
+    },
+    "results/validation/final-health.json": {
+      "sha256": "f165890e3c2be2b3cadbaa1491cd452611462a24faba885c15b469ab17902e2a",
+      "size": 5759,
+      "mtimeNs": 1795672277399005871
+    },
+    "results/validation/fresh-start-smoke.json": {
+      "sha256": "4b0dc49e274f818953489ad7fd1620a2870a25064c91827f978a3c8901ce7ffd",
+      "size": 1716,
+      "mtimeNs": 1795671927082750027
+    },
+    "results/validation/full-state-before-storage-change/a-state.json": {
+      "sha256": "4cc6ac9b0eb75759ae5d7a6263780b2a96a91ba39aaf080852805cd037c4371b",
+      "size": 18525046,
+      "mtimeNs": 1795672106788821155
+    },
+    "results/validation/full-state-before-storage-change/b-state.json": {
+      "sha256": "6673e0292755ade229aac4502a350d09c0c73bfe41c5518c13d8ba8832694e1b",
+      "size": 18710195,
+      "mtimeNs": 1795672106705006684
+    },
+    "results/validation/local-checks.json": {
+      "sha256": "09029cedff5e52d84550061fe4e7dac8243ae4588afb539f73be51d58a657470",
+      "size": 524,
+      "mtimeNs": 1795671975031339698
+    },
+    "results/validation/original-project-preservation.json": {
+      "sha256": "1647c538b9cc81b212ad14995d9a8d07f863db80a608b78b80c699bad540f8d4",
+      "size": 208,
+      "mtimeNs": 1795672277399005871
+    },
+    "results/validation/redeem-3-xwl-receipt.json": {
+      "sha256": "c5506093c05be3250d9a6af790423c4fdb899289d56a0f53f70becc8b60c2a5a",
+      "size": 1857,
+      "mtimeNs": 1795671513572310804
+    },
+    "results/validation/restart-first-attempt-error.txt": {
+      "sha256": "263a5b5fe362d8e466c010315e8464137c74af9905b87832955d57014a893a8e",
+      "size": 239,
+      "mtimeNs": 1795672064855233649
+    },
+    "results/validation/restart-summary.json": {
+      "sha256": "5b76531803d0170c74dac0f5cb33a1a29a9fdde5f7879f34ddd35dfc25175d9f",
+      "size": 7247,
+      "mtimeNs": 1795672210634171460
+    },
+    "results/validation/restored-desktop.png": {
+      "sha256": "8594c5dffd400785bd4a6d3b90f4274cddc2aaba3871bebc460d8dfdf13831db",
+      "size": 197539,
+      "mtimeNs": 1795672210462317757
+    },
+    "results/validation/restored-mobile.png": {
+      "sha256": "524f93533e321d490c3e9a1f9a24d627da126d1a5ccbbcbd20f6923a345bbae4",
+      "size": 167410,
+      "mtimeNs": 1795672210574222494
+    },
+    "results/validation/session-before-fingerprints.json": {
+      "sha256": "bc5b0f30bbfffa94f68219eb62a6da951972ede5dbcc57aa1b9fa0a4b9277ff4",
+      "size": 1103,
+      "mtimeNs": 1795671878654592110
+    },
+    "results/validation/source-sha256.json": {
+      "sha256": "dcbe23e8a522039c90820571542dfdc8d77f2fb712e4a07a90833ec93046d0b6",
+      "size": 1849,
+      "mtimeNs": 1795672277414971105
+    },
+    "results/validation/submit-forward-claim-receipt.json": {
+      "sha256": "a5210ffd254b52b569fc9107b321b083aea551e99390ae3608e443c16e27c333",
+      "size": 2129,
+      "mtimeNs": 1795671448581097564
+    },
+    "results/validation/submit-invalid-claim-receipt.json": {
+      "sha256": "c0bbe8f2cdad21f802e11301fda0fbe40fc019f87978d43dff04f7e179374fce",
+      "size": 2129,
+      "mtimeNs": 1795671514669071887
+    },
+    "results/validation/submit-return-claim-receipt.json": {
+      "sha256": "7214c90517545bc802266e7392aae9d89906e946b4fa7b0d2e3e1ccd5b13c46b",
+      "size": 2129,
+      "mtimeNs": 1795671481514163810
+    },
+    "results/validation/summary.json": {
+      "sha256": "40a614868665aa6ea4d2296d3aca5030391170a330bdafad9aba0ea789b01cba",
+      "size": 2111,
+      "mtimeNs": 1795672277414971105
+    },
+    "results/validation/watcher-cancel-receipt.json": {
+      "sha256": "2ed3fbe1bb8ef2f554f32b9e924ac6d251c454b85bbac5cb9223a31ee5d2c872",
+      "size": 1779,
+      "mtimeNs": 1795671515897362332
+    },
+    "runtime/a-anvil.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1795671398787069060
+    },
+    "runtime/a-state.json": {
+      "sha256": "a548411c3f3a7ac75c31627f65d3a0167ebc55c82fb324a0e84579d9609bb3c4",
+      "size": 1806978,
+      "mtimeNs": 1795672769409961778
+    },
+    "runtime/b-anvil.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1795671399250732893
+    },
+    "runtime/b-state.json": {
+      "sha256": "be0e2df106944ef7daac60a44ace488c6558d38040c4168bcee18a464c8243aa",
+      "size": 1803712,
+      "mtimeNs": 1795672769370076400
+    },
+    "runtime/launcher.lock": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "mtimeNs": 1795672196158552881
+    },
+    "runtime/launcher.log": {
+      "sha256": "3de07440e06c91113e0daec52395712e2bc5ddacf9360ccb7b14ce5e61816889",
+      "size": 279,
+      "mtimeNs": 1795672197269265056
+    },
+    "runtime/session.json": {
+      "sha256": "80b1a6f67f5c1bcc093b7fa2fa52fcb9f0ef89286aa8967820779b5f7f8f0b1b",
+      "size": 1381,
+      "mtimeNs": 1795671878866447937
+    },
+    "runtime/watcher.jsonl": {
+      "sha256": "861acdf5ee9e285292e3d825cec466edf47cdcde368494c595829da1f243dd2a",
+      "size": 906,
+      "mtimeNs": 1795671515721338668
+    },
+    "runtime/watcher.log": {
+      "sha256": "80c2f37240379bf9549157af22d155b8ab1ccededdda7a97dac25db82e9e0667",
+      "size": 1044,
+      "mtimeNs": 1795672197533254563
+    },
+    "scripts/check.mjs": {
+      "sha256": "69ab31c3a53044448f2cb7fcd49737268f33812dace993468843917f669cf2e9",
+      "size": 1710,
+      "mtimeNs": 1795671526183862816
+    },
+    "scripts/run.sh": {
+      "sha256": "312f8ddf06c393ad18f10f7b7ffeaeda1d1aed859930b4679f0baa343bbebecf",
+      "size": 584,
+      "mtimeNs": 1795671800583438581
+    },
+    "scripts/server.mjs": {
+      "sha256": "8bb5ef00b42470a99a339678f4636c3dd5038cf68fd571fc0564652458001dc2",
+      "size": 14105,
+      "mtimeNs": 1795671719639001346
+    },
+    "scripts/start.mjs": {
+      "sha256": "a9d5d589427fd27b7ac85e66a0a2cd335d72e12e35d3ec89dc123ef9f294a471",
+      "size": 8882,
+      "mtimeNs": 1795672137045132398
+    },
+    "scripts/stop.mjs": {
+      "sha256": "952a067096b3e37d885c840fb9a024d39099cac5c8312b63e5ac5171a14afa5b",
+      "size": 1168,
+      "mtimeNs": 1795671719579088732
+    },
+    "web/app.mjs": {
+      "sha256": "fac77def02244cb0a6c69d430437ab3861021979f40056441d4ad1b4d91e3a2b",
+      "size": 15042,
+      "mtimeNs": 1795671515473305324
+    },
+    "web/fonts/LICENSE.txt": {
+      "sha256": "1c09d5a13702fa8ee5cd5fa160f26ef72ec1168997673230050f9c0801da5017",
+      "size": 5281,
+      "mtimeNs": 1589492259000000000
+    },
+    "web/fonts/NanumBarunGothic.ttf": {
+      "sha256": "9b872773134e2e4d8c0b17021266786576db06c843ede0d0b523b214a450756c",
+      "size": 4186060,
+      "mtimeNs": 1589468996000000000
+    },
+    "web/index.html": {
+      "sha256": "5dd67f8d7f864029e371462466b5fbb25f1c8c3ee3759ee2897647b2b65a21cf",
+      "size": 8685,
+      "mtimeNs": 1795671055268646521
+    },
+    "web/style.css": {
+      "sha256": "14c8e83ac81c0d6527b9916b35b72cd3981ed2b0f59448dde677dd6e237e2ec1",
+      "size": 12351,
+      "mtimeNs": 1795672060842643758
+    },
+    "web/vendor/README.md": {
+      "sha256": "afd7874803fce603c9ed1656cb527adfc8a5100341d24da5f1cd90d46fa4a7af",
+      "size": 1953,
+      "mtimeNs": 1795671608946438513
+    },
+    "web/vendor/ethers.mjs": {
+      "sha256": "66580dbb32353addbbfd2c1880a29693436c2d41ebdd4bf4a4516b9ad6f5f5ea",
+      "size": 512985,
+      "mtimeNs": 1795670767656568588
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "startedAt": "2026-11-26T05:37:18.910Z",
+  "baseUrl": "http://127.0.0.1:8680",
+  "scope": "local chains 31337/31338; browser fixture wallet; automatic cancellation watcher",
+  "wallClockChallengeWait": true,
+  "steps": [
+    {
+      "name": "deposit-3-wl",
+      "chain": "a",
+      "txHash": "0xbedb4766e2ad432fb16ed82261c08fbc549922602565dc11750e312c8da1832f",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 45,
+      "receipt": "deposit-3-wl-receipt.json"
+    },
+    {
+      "name": "burn-1-xwl",
+      "chain": "a",
+      "txHash": "0x5593a2673d6e12f7fc89ce58165e0abc3b97ab48a0db7a6939eae2447f730b65",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 46,
+      "receipt": "burn-1-xwl-receipt.json"
+    },
+    {
+      "name": "submit-forward-claim",
+      "chain": "b",
+      "txHash": "0x18c6624d2ea3409d38847eecf5769c4a5fc858b2efe3482de5620b9839dc3ee4",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 49,
+      "receipt": "submit-forward-claim-receipt.json"
+    },
+    {
+      "name": "execute-forward-claim",
+      "chain": "b",
+      "txHash": "0xe64140b40f76b66c2d71367213f81c710eb0151f184897238d6395b6a2579733",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 80,
+      "receipt": "execute-forward-claim-receipt.json"
+    },
+    {
+      "name": "burn-1-wwl",
+      "chain": "b",
+      "txHash": "0xabf03e6f3c0cbdca2d457173a0844d0d33990594e1391dd3f6ef945b5114bb02",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 81,
+      "receipt": "burn-1-wwl-receipt.json"
+    },
+    {
+      "name": "submit-return-claim",
+      "chain": "a",
+      "txHash": "0x5de90a010f83bcf89ad9c67b8bf984d8fc6eb21e03803da3284d54fbbf5fa142",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 82,
+      "receipt": "submit-return-claim-receipt.json"
+    },
+    {
+      "name": "execute-return-claim",
+      "chain": "a",
+      "txHash": "0x7dc368502fa0fad97523a34fc1d30494acb2038eeff468485ff1ad24faa7685f",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 113,
+      "receipt": "execute-return-claim-receipt.json"
+    },
+    {
+      "name": "redeem-3-xwl",
+      "chain": "a",
+      "txHash": "0x9f1c9759be027ee8a588d7bffc662118459e5bdadf094625340ee285648babe0",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 114,
+      "receipt": "redeem-3-xwl-receipt.json"
+    },
+    {
+      "name": "submit-invalid-claim",
+      "chain": "b",
+      "txHash": "0x948f00eb7d0cf295a458590ce5f412efdea3a83c2ee7645cfb2ef427fd0f8069",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 115,
+      "receipt": "submit-invalid-claim-receipt.json"
+    }
+  ],
+  "checks": [
+    {
+      "name": "deposit-one-to-one",
+      "passed": true,
+      "totalSupplyA": "3000000000000000000",
+      "totalSupplyB": "0",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "forward-burn-locks-collateral",
+      "passed": true,
+      "totalSupplyA": "2000000000000000000",
+      "totalSupplyB": "0",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "execute-forward-claim-early-execution-rejected",
+      "passed": true,
+      "rpcError": "execution reverted: challenge active"
+    },
+    {
+      "name": "execute-forward-claim-challenge-wait",
+      "passed": true,
+      "waitedMilliseconds": 29921,
+      "executeAfter": 1795671478
+    },
+    {
+      "name": "forward-claim-mints-on-b",
+      "passed": true,
+      "totalSupplyA": "2000000000000000000",
+      "totalSupplyB": "1000000000000000000",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "execute-return-claim-early-execution-rejected",
+      "passed": true,
+      "rpcError": "execution reverted: challenge active"
+    },
+    {
+      "name": "execute-return-claim-challenge-wait",
+      "passed": true,
+      "waitedMilliseconds": 29855,
+      "executeAfter": 1795671511
+    },
+    {
+      "name": "return-restores-xwl",
+      "passed": true,
+      "totalSupplyA": "3000000000000000000",
+      "totalSupplyB": "0",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "roundtrip-collateral-and-supplies-zero",
+      "passed": true,
+      "totalSupplyA": "0",
+      "totalSupplyB": "0",
+      "vaultBalance": "0"
+    },
+    {
+      "name": "cancelled-claim-cannot-execute",
+      "passed": true,
+      "rpcError": "execution reverted: claim not pending"
+    },
+    {
+      "name": "invalid-claim-does-not-mint",
+      "passed": true,
+      "totalSupplyA": "0",
+      "totalSupplyB": "0",
+      "vaultBalance": "0"
+    }
+  ],
+  "browserErrors": [],
+  "dialogs": [],
+  "challengeSeconds": 30,
+  "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+  "initialStatus": {
+    "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0x51a6288cfc9b5e457433d680bd59b02c5040bc049b8a752837bbe24a6fa5289b",
+        "symbol": "xWL",
+        "bindingTxHash": "0x8ca930a29f27eab193cef91024452468004fae7bc645e1b81d2aaf1aa120bf55",
+        "blockNumber": 43,
+        "timestamp": 1795671442,
+        "totalSupply": "0",
+        "vaultBalance": "0"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x91cf486100c47a20e6912b3b390906133e486bbde48f82b995a020a14813f867",
+        "symbol": "wWL",
+        "bindingTxHash": "0xcb04aaaa94c79587c50d54da64931dcfdeabd3b854881cf09c90168eefe4e4f6",
+        "blockNumber": 43,
+        "timestamp": 1795671442,
+        "totalSupply": "0",
+        "vaultBalance": "0"
+      }
+    },
+    "burns": [],
+    "claims": [],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-11-26T05:37:22.522Z",
+      "lastError": null,
+      "cancelled": 0,
+      "pending": 0,
+      "checks": []
+    }
+  },
+  "wallet": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "cancellation": {
+    "claimId": "0x95f3b811056e9421dfbb03870353a2d77819eecb88aebae9c3024fc02f27982d",
+    "transferId": "0x8e74c7cafe2a56512684a0e6ce1205c1bb863993cbdf77969f95fcc86885da7b",
+    "txHash": "0xa6a97ae26a455c9de89347bfc92bce507b5460e32aa845524977a05bf0e31788",
+    "from": "0xa0ee7a142d267c1f36714e4a8f75612f20a79720",
+    "receipt": "watcher-cancel-receipt.json"
+  },
+  "finalStatus": {
+    "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0x51a6288cfc9b5e457433d680bd59b02c5040bc049b8a752837bbe24a6fa5289b",
+        "symbol": "xWL",
+        "bindingTxHash": "0x8ca930a29f27eab193cef91024452468004fae7bc645e1b81d2aaf1aa120bf55",
+        "blockNumber": 116,
+        "timestamp": 1795671515,
+        "totalSupply": "0",
+        "vaultBalance": "0"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x91cf486100c47a20e6912b3b390906133e486bbde48f82b995a020a14813f867",
+        "symbol": "wWL",
+        "bindingTxHash": "0xcb04aaaa94c79587c50d54da64931dcfdeabd3b854881cf09c90168eefe4e4f6",
+        "blockNumber": 116,
+        "timestamp": 1795671515,
+        "totalSupply": "0",
+        "vaultBalance": "0"
+      }
+    },
+    "burns": [
+      {
+        "chain": "a",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "nonce": "1",
+        "sender": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "destinationChain": 31338,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0x5593a2673d6e12f7fc89ce58165e0abc3b97ab48a0db7a6939eae2447f730b65",
+        "blockNumber": 46,
+        "blockHash": "0xfa0aab7d0519a3f3eff4aa18144b001c581155f0edf3a573cc74e615d9b41842"
+      },
+      {
+        "chain": "b",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "nonce": "1",
+        "sender": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "destinationChain": 31337,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0xabf03e6f3c0cbdca2d457173a0844d0d33990594e1391dd3f6ef945b5114bb02",
+        "blockNumber": 81,
+        "blockHash": "0xf4fb40cfe51fccac666fda344eeea13d2221e611d92636fe092da29f1d445513"
+      }
+    ],
+    "claims": [
+      {
+        "chain": "a",
+        "claimId": "0xa8edde344b78bd1c4c1692d9e8e8119ef0751fecb716fc33d4f574eba8eea3fd",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "sourceNonce": "1",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "executeAfter": 1795671511,
+        "status": 3,
+        "consumed": true,
+        "txHash": "0x5de90a010f83bcf89ad9c67b8bf984d8fc6eb21e03803da3284d54fbbf5fa142",
+        "cancelTxHash": null,
+        "executeTxHash": "0x7dc368502fa0fad97523a34fc1d30494acb2038eeff468485ff1ad24faa7685f"
+      },
+      {
+        "chain": "b",
+        "claimId": "0x1fdb53be714e15af2d3e47a6ea4d7c128527772a77a47abc874c164f3f7ed0bd",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "sourceNonce": "1",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "executeAfter": 1795671478,
+        "status": 3,
+        "consumed": true,
+        "txHash": "0x18c6624d2ea3409d38847eecf5769c4a5fc858b2efe3482de5620b9839dc3ee4",
+        "cancelTxHash": null,
+        "executeTxHash": "0xe64140b40f76b66c2d71367213f81c710eb0151f184897238d6395b6a2579733"
+      },
+      {
+        "chain": "b",
+        "claimId": "0x95f3b811056e9421dfbb03870353a2d77819eecb88aebae9c3024fc02f27982d",
+        "transferId": "0x8e74c7cafe2a56512684a0e6ce1205c1bb863993cbdf77969f95fcc86885da7b",
+        "sourceNonce": "1795671514072",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "executeAfter": 1795671544,
+        "status": 2,
+        "consumed": false,
+        "txHash": "0x948f00eb7d0cf295a458590ce5f412efdea3a83c2ee7645cfb2ef427fd0f8069",
+        "cancelTxHash": "0xa6a97ae26a455c9de89347bfc92bce507b5460e32aa845524977a05bf0e31788",
+        "executeTxHash": null
+      }
+    ],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-11-26T05:38:36.228Z",
+      "lastError": null,
+      "cancelled": 1,
+      "pending": 0,
+      "checks": [
+        {
+          "time": "2026-11-26T05:37:28.627Z",
+          "chain": "b",
+          "claimId": "0x1fdb53be714e15af2d3e47a6ea4d7c128527772a77a47abc874c164f3f7ed0bd",
+          "decision": "valid",
+          "reason": "source-burn-matches",
+          "txHash": null
+        },
+        {
+          "time": "2026-11-26T05:38:01.715Z",
+          "chain": "a",
+          "claimId": "0xa8edde344b78bd1c4c1692d9e8e8119ef0751fecb716fc33d4f574eba8eea3fd",
+          "decision": "valid",
+          "reason": "source-burn-matches",
+          "txHash": null
+        },
+        {
+          "time": "2026-11-26T05:38:34.810Z",
+          "chain": "b",
+          "claimId": "0x95f3b811056e9421dfbb03870353a2d77819eecb88aebae9c3024fc02f27982d",
+          "decision": "cancel-sent",
+          "reason": "source-burn-not-found",
+          "txHash": "0xa6a97ae26a455c9de89347bfc92bce507b5460e32aa845524977a05bf0e31788"
+        },
+        {
+          "time": "2026-11-26T05:38:35.726Z",
+          "chain": "b",
+          "claimId": "0x95f3b811056e9421dfbb03870353a2d77819eecb88aebae9c3024fc02f27982d",
+          "decision": "cancelled",
+          "reason": "source-burn-not-found",
+          "txHash": "0xa6a97ae26a455c9de89347bfc92bce507b5460e32aa845524977a05bf0e31788"
+        }
+      ]
+    }
+  },
+  "browserSignedTransactions": 9,
+  "automaticCancellationTransactions": 1,
+  "result": "passed",
+  "finishedAt": "2026-11-26T05:38:36.358Z"
+}

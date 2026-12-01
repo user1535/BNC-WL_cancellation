@@ -1,0 +1,86 @@
+{
+  "completedAt": "2026-11-26T06:07:04.289891+00:00",
+  "result": "passed",
+  "project": "/home/gangryun/BNC-WL-cancellation",
+  "protocol": "professor-lock-mint-cancel-v2",
+  "sessionId": "6dd00c29-50e6-4962-93b9-c548a03f5f28",
+  "ui": "http://127.0.0.1:8680/",
+  "flow": [
+    "native WL lock in Vault on 31337",
+    "wWL mint on 31338",
+    "wWL burn on 31338",
+    "native WL unlock on 31337"
+  ],
+  "nativeVaultHasNoERC20": true,
+  "contractTestsPassed": 23,
+  "browserSignedUserTransactions": 8,
+  "automaticCancellationTransactions": 2,
+  "cancellationTestVaultFundedWei": "3000000000000000000",
+  "restartPreservedReceipts": 10,
+  "restartTransactionsSubmitted": 0,
+  "challengeSeconds": 30,
+  "sourceConfirmationBlocks": 2,
+  "final": {
+    "vaultWei": "0",
+    "wWLSupply": "0",
+    "totalLockedWei": "3000000000000000000",
+    "totalUnlockedWei": "3000000000000000000",
+    "sources": 2,
+    "executedClaims": 2,
+    "cancelledClaims": 2,
+    "pendingClaims": 0,
+    "watcherRunning": true
+  },
+  "nativeBalanceAccounting": {
+    "before": {
+      "a": "10000000000000000000000",
+      "b": "10000000000000000000000"
+    },
+    "after": {
+      "a": "9999999500910522384028",
+      "b": "9999999499064697653216"
+    },
+    "userGasFees": {
+      "a": "499089477615972",
+      "b": "500935302346784"
+    }
+  },
+  "previousSession": {
+    "archive": "/home/gangryun/BNC-WL-cancellation/archives/xwl-v1-87d8a5db-a268-49d8-8b9b-c585040409b5",
+    "previousSessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+    "preservedFiles": 63,
+    "hashSizeMtimeUnchanged": true,
+    "oldVaultBalanceWei": "3000000000000000000",
+    "assetMigrationTransactions": 0,
+    "oldReceiptsReusedAsNewExecution": false,
+    "newSessionId": "6dd00c29-50e6-4962-93b9-c548a03f5f28"
+  },
+  "originalProject": {
+    "project": "/home/gangryun/BNC-WL",
+    "filesChecked": 128,
+    "hashSizeMtimeUnchanged": true,
+    "protectedHistoricalFiles": 73
+  },
+  "sourceConsensusAuthenticated": false,
+  "operatorApprovalSignatures": false,
+  "risc0Proofs": 0,
+  "externalDeployment": false,
+  "realAssets": false,
+  "limitations": [
+    "trusted RPC and timely cancellation",
+    "missed invalid mint can issue unbacked wWL; missed invalid unlock can release Vault collateral",
+    "canceller can censor valid claims",
+    "public Anvil wallets; no independent source consensus/finality authentication"
+  ],
+  "evidence": {
+    "contracts": "contracts.json",
+    "browser": "browser-summary.json",
+    "restart": "restart-summary.json",
+    "health": "final-health.json",
+    "oldSession": "previous-session-preservation.json",
+    "originalProject": "original-project-preservation.json",
+    "sourceHashes": "source-sha256.json",
+    "desktop": "restored-desktop.png",
+    "mobile": "restored-mobile.png"
+  }
+}

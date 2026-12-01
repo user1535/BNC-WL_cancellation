@@ -1,0 +1,1624 @@
+{
+  "source": "/home/gangryun/BNC-WL-cancellation/results/narration-20261201/wl-bridge-korean-narration.mp4",
+  "engine": "faster-whisper-base acoustic forced alignment",
+  "local_only": true,
+  "listening_review": "not_performed",
+  "clips": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 12,
+      "words": [
+        {
+          "word": " 지금",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.95022
+        },
+        {
+          "word": " 보시는",
+          "start": 0.5,
+          "end": 1.0,
+          "probability": 0.9895
+        },
+        {
+          "word": " 화면은",
+          "start": 1.0,
+          "end": 1.52,
+          "probability": 0.98213
+        },
+        {
+          "word": " 감시·취소",
+          "start": 1.52,
+          "end": 2.16,
+          "probability": 0.6403
+        },
+        {
+          "word": " 방식을",
+          "start": 2.16,
+          "end": 2.68,
+          "probability": 0.99254
+        },
+        {
+          "word": " 적용한",
+          "start": 2.68,
+          "end": 3.14,
+          "probability": 0.99388
+        },
+        {
+          "word": " 로컬",
+          "start": 3.14,
+          "end": 3.52,
+          "probability": 0.89205
+        },
+        {
+          "word": " 브리지입니다",
+          "start": 3.52,
+          "end": 4.24,
+          "probability": 0.7496
+        },
+        {
+          "word": ".",
+          "start": 4.24,
+          "end": 5.3,
+          "probability": 0.97329
+        },
+        {
+          "word": " 체인",
+          "start": 5.3,
+          "end": 5.66,
+          "probability": 0.93298
+        },
+        {
+          "word": " 에이의",
+          "start": 5.66,
+          "end": 6.04,
+          "probability": 0.41242
+        },
+        {
+          "word": " 더블유",
+          "start": 6.04,
+          "end": 6.4,
+          "probability": 0.75369
+        },
+        {
+          "word": " 엘을",
+          "start": 6.4,
+          "end": 6.76,
+          "probability": 0.447
+        },
+        {
+          "word": " 잠그고",
+          "start": 6.76,
+          "end": 7.2,
+          "probability": 0.69066
+        },
+        {
+          "word": ",",
+          "start": 7.2,
+          "end": 7.84,
+          "probability": 0.30157
+        },
+        {
+          "word": " 체인",
+          "start": 7.84,
+          "end": 8.12,
+          "probability": 0.98695
+        },
+        {
+          "word": " 비에서",
+          "start": 8.12,
+          "end": 8.52,
+          "probability": 0.7635
+        },
+        {
+          "word": " 같은",
+          "start": 8.52,
+          "end": 8.88,
+          "probability": 0.98097
+        },
+        {
+          "word": " 수량의",
+          "start": 8.88,
+          "end": 9.4,
+          "probability": 0.86809
+        },
+        {
+          "word": " 랩트",
+          "start": 9.4,
+          "end": 9.78,
+          "probability": 0.88581
+        },
+        {
+          "word": " 더블유",
+          "start": 9.78,
+          "end": 10.28,
+          "probability": 0.88907
+        },
+        {
+          "word": " 엘을",
+          "start": 10.28,
+          "end": 10.7,
+          "probability": 0.81529
+        },
+        {
+          "word": " 발행합니다",
+          "start": 10.7,
+          "end": 11.24,
+          "probability": 0.91265
+        },
+        {
+          "word": ".",
+          "start": 11.24,
+          "end": 11.64,
+          "probability": 0.99215
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 12,
+      "end": 21,
+      "words": [
+        {
+          "word": " 먼저",
+          "start": 12.0,
+          "end": 12.58,
+          "probability": 0.99204
+        },
+        {
+          "word": " 백",
+          "start": 12.58,
+          "end": 12.82,
+          "probability": 0.18913
+        },
+        {
+          "word": " 더블유",
+          "start": 12.82,
+          "end": 13.34,
+          "probability": 0.46021
+        },
+        {
+          "word": " 엘을",
+          "start": 13.34,
+          "end": 13.7,
+          "probability": 0.38033
+        },
+        {
+          "word": " 잠그겠습니다",
+          "start": 13.7,
+          "end": 14.28,
+          "probability": 0.55435
+        },
+        {
+          "word": ".",
+          "start": 14.28,
+          "end": 15.36,
+          "probability": 0.88755
+        },
+        {
+          "word": " 수신자를",
+          "start": 15.36,
+          "end": 15.92,
+          "probability": 0.92005
+        },
+        {
+          "word": " 지정하고",
+          "start": 15.92,
+          "end": 16.54,
+          "probability": 0.99317
+        },
+        {
+          "word": " 버튼을",
+          "start": 16.54,
+          "end": 17.12,
+          "probability": 0.99426
+        },
+        {
+          "word": " 누르면",
+          "start": 17.12,
+          "end": 17.42,
+          "probability": 0.99528
+        },
+        {
+          "word": ",",
+          "start": 17.42,
+          "end": 17.9,
+          "probability": 0.01379
+        },
+        {
+          "word": " 더블유",
+          "start": 17.9,
+          "end": 18.3,
+          "probability": 0.89788
+        },
+        {
+          "word": " 엘이",
+          "start": 18.3,
+          "end": 18.58,
+          "probability": 0.88572
+        },
+        {
+          "word": " 체인",
+          "start": 18.58,
+          "end": 19.0,
+          "probability": 0.72077
+        },
+        {
+          "word": " 에이의",
+          "start": 19.0,
+          "end": 19.3,
+          "probability": 0.56181
+        },
+        {
+          "word": " 볼트에",
+          "start": 19.3,
+          "end": 19.68,
+          "probability": 0.79802
+        },
+        {
+          "word": " 보관됩니다",
+          "start": 19.68,
+          "end": 20.26,
+          "probability": 0.90992
+        },
+        {
+          "word": ".",
+          "start": 20.26,
+          "end": 20.7,
+          "probability": 0.99862
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 21,
+      "end": 36,
+      "words": [
+        {
+          "word": " 잠금",
+          "start": 21.0,
+          "end": 21.84,
+          "probability": 0.81574
+        },
+        {
+          "word": " 거래가",
+          "start": 21.84,
+          "end": 22.22,
+          "probability": 0.87922
+        },
+        {
+          "word": " 확인되면",
+          "start": 22.22,
+          "end": 22.82,
+          "probability": 0.95868
+        },
+        {
+          "word": " 브라우저가",
+          "start": 22.82,
+          "end": 24.66,
+          "probability": 0.90641
+        },
+        {
+          "word": " 발행",
+          "start": 24.66,
+          "end": 25.02,
+          "probability": 0.90077
+        },
+        {
+          "word": " 청구를",
+          "start": 25.02,
+          "end": 25.5,
+          "probability": 0.85687
+        },
+        {
+          "word": " 자동으로",
+          "start": 25.5,
+          "end": 26.02,
+          "probability": 0.99016
+        },
+        {
+          "word": " 등록합니다",
+          "start": 26.02,
+          "end": 26.78,
+          "probability": 0.95285
+        },
+        {
+          "word": ".",
+          "start": 26.78,
+          "end": 27.36,
+          "probability": 0.9141
+        },
+        {
+          "word": " 화면의",
+          "start": 27.36,
+          "end": 28.76,
+          "probability": 0.73854
+        },
+        {
+          "word": " 삼십",
+          "start": 28.76,
+          "end": 29.06,
+          "probability": 0.48545
+        },
+        {
+          "word": " 초는",
+          "start": 29.06,
+          "end": 29.52,
+          "probability": 0.57831
+        },
+        {
+          "word": " 잘못된",
+          "start": 29.52,
+          "end": 30.42,
+          "probability": 0.98194
+        },
+        {
+          "word": " 청구를",
+          "start": 30.42,
+          "end": 30.98,
+          "probability": 0.99524
+        },
+        {
+          "word": " 발견하고",
+          "start": 30.98,
+          "end": 31.72,
+          "probability": 0.99231
+        },
+        {
+          "word": " 취소할",
+          "start": 31.72,
+          "end": 32.7,
+          "probability": 0.98824
+        },
+        {
+          "word": " 수",
+          "start": 32.7,
+          "end": 32.84,
+          "probability": 0.98666
+        },
+        {
+          "word": " 있도록",
+          "start": 32.84,
+          "end": 33.2,
+          "probability": 0.99678
+        },
+        {
+          "word": " 설정한",
+          "start": 33.2,
+          "end": 34.3,
+          "probability": 0.98609
+        },
+        {
+          "word": " 대기",
+          "start": 34.3,
+          "end": 34.66,
+          "probability": 0.94803
+        },
+        {
+          "word": " 시간입니다",
+          "start": 34.66,
+          "end": 35.26,
+          "probability": 0.81865
+        },
+        {
+          "word": ".",
+          "start": 35.26,
+          "end": 35.8,
+          "probability": 0.99544
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 36,
+      "end": 51,
+      "words": [
+        {
+          "word": " 이",
+          "start": 36.0,
+          "end": 36.48,
+          "probability": 0.0195
+        },
+        {
+          "word": " 동안",
+          "start": 36.48,
+          "end": 36.72,
+          "probability": 0.88823
+        },
+        {
+          "word": " 감시",
+          "start": 36.72,
+          "end": 37.24,
+          "probability": 0.79313
+        },
+        {
+          "word": " 서버는",
+          "start": 37.24,
+          "end": 37.82,
+          "probability": 0.86835
+        },
+        {
+          "word": " 원본",
+          "start": 37.82,
+          "end": 38.6,
+          "probability": 0.94533
+        },
+        {
+          "word": " 거래와",
+          "start": 38.6,
+          "end": 39.18,
+          "probability": 0.81505
+        },
+        {
+          "word": " 청구의",
+          "start": 39.18,
+          "end": 40.06,
+          "probability": 0.95672
+        },
+        {
+          "word": " 수량",
+          "start": 40.06,
+          "end": 40.36,
+          "probability": 0.96644
+        },
+        {
+          "word": ",",
+          "start": 40.36,
+          "end": 40.98,
+          "probability": 0.47529
+        },
+        {
+          "word": " 수신자를",
+          "start": 40.98,
+          "end": 41.58,
+          "probability": 0.94193
+        },
+        {
+          "word": " 대조합니다",
+          "start": 41.58,
+          "end": 42.48,
+          "probability": 0.63215
+        },
+        {
+          "word": ".",
+          "start": 42.48,
+          "end": 43.86,
+          "probability": 0.91523
+        },
+        {
+          "word": " 잘못된",
+          "start": 43.86,
+          "end": 44.44,
+          "probability": 0.96954
+        },
+        {
+          "word": " 청구에는",
+          "start": 44.44,
+          "end": 45.04,
+          "probability": 0.98455
+        },
+        {
+          "word": " 취소",
+          "start": 45.04,
+          "end": 45.58,
+          "probability": 0.97675
+        },
+        {
+          "word": " 거래를",
+          "start": 45.58,
+          "end": 46.02,
+          "probability": 0.93326
+        },
+        {
+          "word": " 보내며",
+          "start": 46.02,
+          "end": 46.5,
+          "probability": 0.70069
+        },
+        {
+          "word": ",",
+          "start": 46.5,
+          "end": 46.9,
+          "probability": 0.05139
+        },
+        {
+          "word": " 사용자",
+          "start": 46.9,
+          "end": 47.4,
+          "probability": 0.97779
+        },
+        {
+          "word": " 거래는",
+          "start": 47.4,
+          "end": 48.02,
+          "probability": 0.98924
+        },
+        {
+          "word": " 브라우저",
+          "start": 48.02,
+          "end": 48.68,
+          "probability": 0.91606
+        },
+        {
+          "word": " 지갑이",
+          "start": 48.68,
+          "end": 49.62,
+          "probability": 0.84418
+        },
+        {
+          "word": " 서명합니다",
+          "start": 49.62,
+          "end": 50.18,
+          "probability": 0.72598
+        },
+        {
+          "word": ".",
+          "start": 50.18,
+          "end": 50.72,
+          "probability": 0.99589
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 51,
+      "end": 63,
+      "words": [
+        {
+          "word": " 대기가",
+          "start": 51.0,
+          "end": 51.56,
+          "probability": 0.79373
+        },
+        {
+          "word": " 끝나면",
+          "start": 51.56,
+          "end": 52.08,
+          "probability": 0.9472
+        },
+        {
+          "word": " 발행이",
+          "start": 52.08,
+          "end": 52.58,
+          "probability": 0.91697
+        },
+        {
+          "word": " 자동",
+          "start": 52.58,
+          "end": 52.94,
+          "probability": 0.96776
+        },
+        {
+          "word": " 실행되어",
+          "start": 52.94,
+          "end": 53.5,
+          "probability": 0.78189
+        },
+        {
+          "word": " 백",
+          "start": 53.5,
+          "end": 53.96,
+          "probability": 0.31709
+        },
+        {
+          "word": " 랩트",
+          "start": 53.96,
+          "end": 54.26,
+          "probability": 0.65605
+        },
+        {
+          "word": " 더블유",
+          "start": 54.26,
+          "end": 54.62,
+          "probability": 0.55204
+        },
+        {
+          "word": " 엘을",
+          "start": 54.62,
+          "end": 54.88,
+          "probability": 0.3877
+        },
+        {
+          "word": " 받습니다",
+          "start": 54.88,
+          "end": 55.26,
+          "probability": 0.60987
+        },
+        {
+          "word": ".",
+          "start": 55.26,
+          "end": 55.66,
+          "probability": 0.69001
+        },
+        {
+          "word": " 이제",
+          "start": 55.66,
+          "end": 56.6,
+          "probability": 0.94373
+        },
+        {
+          "word": " 이",
+          "start": 56.6,
+          "end": 56.86,
+          "probability": 0.08552
+        },
+        {
+          "word": " 중",
+          "start": 56.86,
+          "end": 56.98,
+          "probability": 0.98061
+        },
+        {
+          "word": " 오십",
+          "start": 56.98,
+          "end": 57.26,
+          "probability": 0.49378
+        },
+        {
+          "word": " 점",
+          "start": 57.26,
+          "end": 57.48,
+          "probability": 0.28427
+        },
+        {
+          "word": " 오",
+          "start": 57.48,
+          "end": 57.64,
+          "probability": 0.09697
+        },
+        {
+          "word": " 랩트",
+          "start": 57.64,
+          "end": 58.0,
+          "probability": 0.99442
+        },
+        {
+          "word": " 더블유",
+          "start": 58.0,
+          "end": 58.52,
+          "probability": 0.85717
+        },
+        {
+          "word": " 엘을",
+          "start": 58.52,
+          "end": 58.8,
+          "probability": 0.92775
+        },
+        {
+          "word": " 소각해",
+          "start": 58.8,
+          "end": 59.28,
+          "probability": 0.85084
+        },
+        {
+          "word": ",",
+          "start": 59.28,
+          "end": 60.0,
+          "probability": 0.03966
+        },
+        {
+          "word": " 원래",
+          "start": 60.0,
+          "end": 60.34,
+          "probability": 0.98033
+        },
+        {
+          "word": " 체인의",
+          "start": 60.34,
+          "end": 60.8,
+          "probability": 0.85146
+        },
+        {
+          "word": " 더블유",
+          "start": 60.8,
+          "end": 61.18,
+          "probability": 0.85095
+        },
+        {
+          "word": " 엘로",
+          "start": 61.18,
+          "end": 61.46,
+          "probability": 0.78805
+        },
+        {
+          "word": " 돌려받겠습니다",
+          "start": 61.46,
+          "end": 62.12,
+          "probability": 0.75865
+        },
+        {
+          "word": ".",
+          "start": 62.12,
+          "end": 62.76,
+          "probability": 0.98932
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 63,
+      "end": 78,
+      "words": [
+        {
+          "word": " 소각이",
+          "start": 63.0,
+          "end": 63.8,
+          "probability": 0.88552
+        },
+        {
+          "word": " 확인되면",
+          "start": 63.8,
+          "end": 64.4,
+          "probability": 0.97987
+        },
+        {
+          "word": " 체인",
+          "start": 64.4,
+          "end": 65.34,
+          "probability": 0.80099
+        },
+        {
+          "word": " 에이에",
+          "start": 65.34,
+          "end": 65.62,
+          "probability": 0.08402
+        },
+        {
+          "word": " 반환",
+          "start": 65.62,
+          "end": 66.38,
+          "probability": 0.48357
+        },
+        {
+          "word": " 청구가",
+          "start": 66.38,
+          "end": 66.92,
+          "probability": 0.72078
+        },
+        {
+          "word": " 자동으로",
+          "start": 66.92,
+          "end": 67.62,
+          "probability": 0.98146
+        },
+        {
+          "word": " 등록됩니다",
+          "start": 67.62,
+          "end": 68.54,
+          "probability": 0.98175
+        },
+        {
+          "word": ".",
+          "start": 68.54,
+          "end": 69.62,
+          "probability": 0.96768
+        },
+        {
+          "word": " 여기서도",
+          "start": 69.62,
+          "end": 70.2,
+          "probability": 0.70171
+        },
+        {
+          "word": " 삼십",
+          "start": 70.2,
+          "end": 71.06,
+          "probability": 0.47789
+        },
+        {
+          "word": " 초를",
+          "start": 71.06,
+          "end": 71.3,
+          "probability": 0.45796
+        },
+        {
+          "word": " 기다린",
+          "start": 71.3,
+          "end": 71.72,
+          "probability": 0.94373
+        },
+        {
+          "word": " 뒤",
+          "start": 71.72,
+          "end": 71.94,
+          "probability": 0.98924
+        },
+        {
+          "word": ",",
+          "start": 71.94,
+          "end": 72.64,
+          "probability": 0.09842
+        },
+        {
+          "word": " 취소되지",
+          "start": 72.64,
+          "end": 73.18,
+          "probability": 0.94387
+        },
+        {
+          "word": " 않으면",
+          "start": 73.18,
+          "end": 73.68,
+          "probability": 0.98053
+        },
+        {
+          "word": " 브라우저가",
+          "start": 73.68,
+          "end": 74.7,
+          "probability": 0.94054
+        },
+        {
+          "word": " 반환",
+          "start": 74.7,
+          "end": 75.34,
+          "probability": 0.96927
+        },
+        {
+          "word": " 실행",
+          "start": 75.34,
+          "end": 75.72,
+          "probability": 0.87559
+        },
+        {
+          "word": " 거래까지",
+          "start": 75.72,
+          "end": 76.3,
+          "probability": 0.72067
+        },
+        {
+          "word": " 전송합니다",
+          "start": 76.3,
+          "end": 77.1,
+          "probability": 0.95282
+        },
+        {
+          "word": ".",
+          "start": 77.1,
+          "end": 77.7,
+          "probability": 0.99661
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 78,
+      "end": 93,
+      "words": [
+        {
+          "word": " 이",
+          "start": 78.0,
+          "end": 78.52,
+          "probability": 0.9841
+        },
+        {
+          "word": " 프로토타입은",
+          "start": 78.52,
+          "end": 79.58,
+          "probability": 0.89934
+        },
+        {
+          "word": " 감시",
+          "start": 79.58,
+          "end": 80.1,
+          "probability": 0.88383
+        },
+        {
+          "word": " 서버와",
+          "start": 80.1,
+          "end": 80.78,
+          "probability": 0.93064
+        },
+        {
+          "word": " 알피씨를",
+          "start": 80.78,
+          "end": 81.94,
+          "probability": 0.58028
+        },
+        {
+          "word": " 신뢰하는",
+          "start": 81.94,
+          "end": 82.62,
+          "probability": 0.8967
+        },
+        {
+          "word": " 구조입니다",
+          "start": 82.62,
+          "end": 83.4,
+          "probability": 0.9903
+        },
+        {
+          "word": ".",
+          "start": 83.4,
+          "end": 84.64,
+          "probability": 0.96823
+        },
+        {
+          "word": " 부정",
+          "start": 84.64,
+          "end": 84.96,
+          "probability": 0.92785
+        },
+        {
+          "word": " 청구를",
+          "start": 84.96,
+          "end": 85.4,
+          "probability": 0.73318
+        },
+        {
+          "word": " 막으려면",
+          "start": 85.4,
+          "end": 86.04,
+          "probability": 0.92825
+        },
+        {
+          "word": " 서버가",
+          "start": 86.04,
+          "end": 86.92,
+          "probability": 0.98254
+        },
+        {
+          "word": " 대기",
+          "start": 86.92,
+          "end": 87.24,
+          "probability": 0.83823
+        },
+        {
+          "word": " 시간",
+          "start": 87.24,
+          "end": 87.5,
+          "probability": 0.33431
+        },
+        {
+          "word": " 안에",
+          "start": 87.5,
+          "end": 87.82,
+          "probability": 0.9685
+        },
+        {
+          "word": " 취소",
+          "start": 87.82,
+          "end": 88.32,
+          "probability": 0.98559
+        },
+        {
+          "word": " 거래를",
+          "start": 88.32,
+          "end": 88.72,
+          "probability": 0.83557
+        },
+        {
+          "word": " 보내고",
+          "start": 88.72,
+          "end": 89.16,
+          "probability": 0.97244
+        },
+        {
+          "word": ",",
+          "start": 89.16,
+          "end": 89.9,
+          "probability": 0.15488
+        },
+        {
+          "word": " 그",
+          "start": 89.9,
+          "end": 90.0,
+          "probability": 0.99168
+        },
+        {
+          "word": " 거래가",
+          "start": 90.0,
+          "end": 90.5,
+          "probability": 0.95852
+        },
+        {
+          "word": " 블록에",
+          "start": 90.5,
+          "end": 91.18,
+          "probability": 0.84352
+        },
+        {
+          "word": " 포함되어야",
+          "start": 91.18,
+          "end": 91.82,
+          "probability": 0.94839
+        },
+        {
+          "word": " 합니다",
+          "start": 91.82,
+          "end": 92.18,
+          "probability": 0.95916
+        },
+        {
+          "word": ".",
+          "start": 92.18,
+          "end": 92.8,
+          "probability": 0.99832
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 93,
+      "end": 98,
+      "words": [
+        {
+          "word": " 이제",
+          "start": 93.0,
+          "end": 93.54,
+          "probability": 0.91525
+        },
+        {
+          "word": " 반환이",
+          "start": 93.54,
+          "end": 93.96,
+          "probability": 0.74207
+        },
+        {
+          "word": " 완료되어",
+          "start": 93.96,
+          "end": 94.46,
+          "probability": 0.82689
+        },
+        {
+          "word": ",",
+          "start": 94.46,
+          "end": 94.68,
+          "probability": 0.01402
+        },
+        {
+          "word": " 볼트에서",
+          "start": 94.68,
+          "end": 95.02,
+          "probability": 0.61422
+        },
+        {
+          "word": " 수신자에게",
+          "start": 95.02,
+          "end": 95.38,
+          "probability": 0.42299
+        },
+        {
+          "word": " 오십",
+          "start": 95.38,
+          "end": 95.66,
+          "probability": 0.48166
+        },
+        {
+          "word": " 점",
+          "start": 95.66,
+          "end": 95.86,
+          "probability": 0.26925
+        },
+        {
+          "word": " 오",
+          "start": 95.86,
+          "end": 96.18,
+          "probability": 0.01677
+        },
+        {
+          "word": " 더블유",
+          "start": 96.18,
+          "end": 96.7,
+          "probability": 0.09626
+        },
+        {
+          "word": " 엘이",
+          "start": 96.7,
+          "end": 96.86,
+          "probability": 0.32802
+        },
+        {
+          "word": " 지급됩니다",
+          "start": 96.86,
+          "end": 97.36,
+          "probability": 0.96884
+        },
+        {
+          "word": ".",
+          "start": 97.36,
+          "end": 97.84,
+          "probability": 0.97895
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 98,
+      "end": 110.48,
+      "words": [
+        {
+          "word": " 마지막으로",
+          "start": 98.0,
+          "end": 98.98,
+          "probability": 0.99638
+        },
+        {
+          "word": " 실제",
+          "start": 98.98,
+          "end": 99.58,
+          "probability": 0.99519
+        },
+        {
+          "word": " 잠금이나",
+          "start": 99.58,
+          "end": 100.2,
+          "probability": 0.89719
+        },
+        {
+          "word": " 소각이",
+          "start": 100.2,
+          "end": 100.98,
+          "probability": 0.8717
+        },
+        {
+          "word": " 없는",
+          "start": 100.98,
+          "end": 101.22,
+          "probability": 0.99126
+        },
+        {
+          "word": " 부정",
+          "start": 101.22,
+          "end": 101.62,
+          "probability": 0.97096
+        },
+        {
+          "word": " 청구를",
+          "start": 101.62,
+          "end": 102.08,
+          "probability": 0.71746
+        },
+        {
+          "word": " 넣어봅니다",
+          "start": 102.08,
+          "end": 102.64,
+          "probability": 0.86644
+        },
+        {
+          "word": ".",
+          "start": 102.64,
+          "end": 103.74,
+          "probability": 0.95267
+        },
+        {
+          "word": " 발행과",
+          "start": 103.74,
+          "end": 104.3,
+          "probability": 0.83474
+        },
+        {
+          "word": " 반환",
+          "start": 104.3,
+          "end": 104.68,
+          "probability": 0.60701
+        },
+        {
+          "word": " 청구",
+          "start": 104.68,
+          "end": 105.06,
+          "probability": 0.51165
+        },
+        {
+          "word": " 모두",
+          "start": 105.06,
+          "end": 106.0,
+          "probability": 0.71944
+        },
+        {
+          "word": " 감시",
+          "start": 106.0,
+          "end": 106.5,
+          "probability": 0.8958
+        },
+        {
+          "word": " 서버가",
+          "start": 106.5,
+          "end": 106.98,
+          "probability": 0.89537
+        },
+        {
+          "word": " 자동으로",
+          "start": 106.98,
+          "end": 107.62,
+          "probability": 0.98989
+        },
+        {
+          "word": " 취소하는",
+          "start": 107.62,
+          "end": 108.2,
+          "probability": 0.98368
+        },
+        {
+          "word": " 것을",
+          "start": 108.2,
+          "end": 108.54,
+          "probability": 0.99137
+        },
+        {
+          "word": " 확인할",
+          "start": 108.54,
+          "end": 109.22,
+          "probability": 0.99382
+        },
+        {
+          "word": " 수",
+          "start": 109.22,
+          "end": 109.32,
+          "probability": 0.98029
+        },
+        {
+          "word": " 있습니다",
+          "start": 109.32,
+          "end": 109.72,
+          "probability": 0.99563
+        },
+        {
+          "word": ".",
+          "start": 109.72,
+          "end": 110.26,
+          "probability": 0.99609
+        }
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": 1,
+      "clip_id": 1,
+      "start": 0.24,
+      "end": 4.44,
+      "text": "지금 보시는 화면은 감시·취소 방식을 적용한 로컬 브리지입니다.",
+      "spoken_text": "지금 보시는 화면은 감시·취소 방식을 적용한 로컬 브리지입니다.",
+      "aligned_first_word": {
+        "word": " 지금",
+        "start": 0.0,
+        "end": 0.5,
+        "probability": 0.95022
+      },
+      "aligned_last_word": {
+        "word": " 브리지입니다",
+        "start": 3.52,
+        "end": 4.24,
+        "probability": 0.7496
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 2,
+      "clip_id": 1,
+      "start": 5.25,
+      "end": 11.44,
+      "text": "체인 A의 WL을 잠그고, 체인 B에서 같은 수량의 wWL을 발행합니다.",
+      "spoken_text": "체인 에이의 더블유 엘을 잠그고, 체인 비에서 같은 수량의 랩트 더블유 엘을 발행합니다.",
+      "aligned_first_word": {
+        "word": " 체인",
+        "start": 5.3,
+        "end": 5.66,
+        "probability": 0.93298
+      },
+      "aligned_last_word": {
+        "word": " 발행합니다",
+        "start": 10.7,
+        "end": 11.24,
+        "probability": 0.91265
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 3,
+      "clip_id": 2,
+      "start": 12.26,
+      "end": 14.48,
+      "text": "먼저 100 WL을 잠그겠습니다.",
+      "spoken_text": "먼저 백 더블유 엘을 잠그겠습니다.",
+      "aligned_first_word": {
+        "word": " 먼저",
+        "start": 12.0,
+        "end": 12.58,
+        "probability": 0.99204
+      },
+      "aligned_last_word": {
+        "word": " 잠그겠습니다",
+        "start": 13.7,
+        "end": 14.28,
+        "probability": 0.55435
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 4,
+      "clip_id": 2,
+      "start": 15.32,
+      "end": 20.46,
+      "text": "수신자를 지정하고 버튼을 누르면, WL이 체인 A의 Vault에 보관됩니다.",
+      "spoken_text": "수신자를 지정하고 버튼을 누르면, 더블유 엘이 체인 에이의 볼트에 보관됩니다.",
+      "aligned_first_word": {
+        "word": " 수신자를",
+        "start": 15.36,
+        "end": 15.92,
+        "probability": 0.92005
+      },
+      "aligned_last_word": {
+        "word": " 보관됩니다",
+        "start": 19.68,
+        "end": 20.26,
+        "probability": 0.90992
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 5,
+      "clip_id": 3,
+      "start": 21.36,
+      "end": 26.98,
+      "text": "잠금 거래가 확인되면 브라우저가 발행 청구를 자동으로 등록합니다.",
+      "spoken_text": "잠금 거래가 확인되면 브라우저가 발행 청구를 자동으로 등록합니다.",
+      "aligned_first_word": {
+        "word": " 잠금",
+        "start": 21.0,
+        "end": 21.84,
+        "probability": 0.81574
+      },
+      "aligned_last_word": {
+        "word": " 등록합니다",
+        "start": 26.02,
+        "end": 26.78,
+        "probability": 0.95285
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 6,
+      "clip_id": 3,
+      "start": 27.3,
+      "end": 35.46,
+      "text": "화면의 30초는 잘못된 청구를 발견하고 취소할 수 있도록 설정한 대기 시간입니다.",
+      "spoken_text": "화면의 삼십 초는 잘못된 청구를 발견하고 취소할 수 있도록 설정한 대기 시간입니다.",
+      "aligned_first_word": {
+        "word": " 화면의",
+        "start": 27.36,
+        "end": 28.76,
+        "probability": 0.73854
+      },
+      "aligned_last_word": {
+        "word": " 시간입니다",
+        "start": 34.66,
+        "end": 35.26,
+        "probability": 0.81865
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 7,
+      "clip_id": 4,
+      "start": 36.2,
+      "end": 42.68,
+      "text": "이 동안 감시 서버는 원본 거래와 청구의 수량, 수신자를 대조합니다.",
+      "spoken_text": "이 동안 감시 서버는 원본 거래와 청구의 수량, 수신자를 대조합니다.",
+      "aligned_first_word": {
+        "word": " 이",
+        "start": 36.0,
+        "end": 36.48,
+        "probability": 0.0195
+      },
+      "aligned_last_word": {
+        "word": " 대조합니다",
+        "start": 41.58,
+        "end": 42.48,
+        "probability": 0.63215
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 8,
+      "clip_id": 4,
+      "start": 43.89,
+      "end": 50.38,
+      "text": "잘못된 청구에는 취소 거래를 보내며, 사용자 거래는 브라우저 지갑이 서명합니다.",
+      "spoken_text": "잘못된 청구에는 취소 거래를 보내며, 사용자 거래는 브라우저 지갑이 서명합니다.",
+      "aligned_first_word": {
+        "word": " 잘못된",
+        "start": 43.86,
+        "end": 44.44,
+        "probability": 0.96954
+      },
+      "aligned_last_word": {
+        "word": " 서명합니다",
+        "start": 49.62,
+        "end": 50.18,
+        "probability": 0.72598
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 9,
+      "clip_id": 5,
+      "start": 51.26,
+      "end": 55.46,
+      "text": "대기가 끝나면 발행이 자동 실행되어 100 wWL을 받습니다.",
+      "spoken_text": "대기가 끝나면 발행이 자동 실행되어 백 랩트 더블유 엘을 받습니다.",
+      "aligned_first_word": {
+        "word": " 대기가",
+        "start": 51.0,
+        "end": 51.56,
+        "probability": 0.79373
+      },
+      "aligned_last_word": {
+        "word": " 받습니다",
+        "start": 54.88,
+        "end": 55.26,
+        "probability": 0.60987
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 10,
+      "clip_id": 5,
+      "start": 55.69,
+      "end": 62.32,
+      "text": "이제 이 중 50.5 wWL을 소각해, 원래 체인의 WL로 돌려받겠습니다.",
+      "spoken_text": "이제 이 중 오십 점 오 랩트 더블유 엘을 소각해, 원래 체인의 더블유 엘로 돌려받겠습니다.",
+      "aligned_first_word": {
+        "word": " 이제",
+        "start": 55.66,
+        "end": 56.6,
+        "probability": 0.94373
+      },
+      "aligned_last_word": {
+        "word": " 돌려받겠습니다",
+        "start": 61.46,
+        "end": 62.12,
+        "probability": 0.75865
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 11,
+      "clip_id": 6,
+      "start": 63.21,
+      "end": 68.74,
+      "text": "소각이 확인되면 체인 A에 반환 청구가 자동으로 등록됩니다.",
+      "spoken_text": "소각이 확인되면 체인 에이에 반환 청구가 자동으로 등록됩니다.",
+      "aligned_first_word": {
+        "word": " 소각이",
+        "start": 63.0,
+        "end": 63.8,
+        "probability": 0.88552
+      },
+      "aligned_last_word": {
+        "word": " 등록됩니다",
+        "start": 67.62,
+        "end": 68.54,
+        "probability": 0.98175
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 12,
+      "clip_id": 6,
+      "start": 69.61,
+      "end": 77.3,
+      "text": "여기서도 30초를 기다린 뒤, 취소되지 않으면 브라우저가 반환 실행 거래까지 전송합니다.",
+      "spoken_text": "여기서도 삼십 초를 기다린 뒤, 취소되지 않으면 브라우저가 반환 실행 거래까지 전송합니다.",
+      "aligned_first_word": {
+        "word": " 여기서도",
+        "start": 69.62,
+        "end": 70.2,
+        "probability": 0.70171
+      },
+      "aligned_last_word": {
+        "word": " 전송합니다",
+        "start": 76.3,
+        "end": 77.1,
+        "probability": 0.95282
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 13,
+      "clip_id": 7,
+      "start": 78.25,
+      "end": 83.6,
+      "text": "이 프로토타입은 감시 서버와 RPC를 신뢰하는 구조입니다.",
+      "spoken_text": "이 프로토타입은 감시 서버와 알피씨를 신뢰하는 구조입니다.",
+      "aligned_first_word": {
+        "word": " 이",
+        "start": 78.0,
+        "end": 78.52,
+        "probability": 0.9841
+      },
+      "aligned_last_word": {
+        "word": " 구조입니다",
+        "start": 82.62,
+        "end": 83.4,
+        "probability": 0.9903
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 14,
+      "clip_id": 7,
+      "start": 84.66,
+      "end": 92.38,
+      "text": "부정 청구를 막으려면 서버가 대기 시간 안에 취소 거래를 보내고, 그 거래가 블록에 포함되어야 합니다.",
+      "spoken_text": "부정 청구를 막으려면 서버가 대기 시간 안에 취소 거래를 보내고, 그 거래가 블록에 포함되어야 합니다.",
+      "aligned_first_word": {
+        "word": " 부정",
+        "start": 84.64,
+        "end": 84.96,
+        "probability": 0.92785
+      },
+      "aligned_last_word": {
+        "word": " 합니다",
+        "start": 91.82,
+        "end": 92.18,
+        "probability": 0.95916
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 15,
+      "clip_id": 8,
+      "start": 93.2,
+      "end": 97.56,
+      "text": "이제 반환이 완료되어, Vault에서 수신자에게 50.5 WL이 지급됩니다.",
+      "spoken_text": "이제 반환이 완료되어, 볼트에서 수신자에게 오십 점 오 더블유 엘이 지급됩니다.",
+      "aligned_first_word": {
+        "word": " 이제",
+        "start": 93.0,
+        "end": 93.54,
+        "probability": 0.91525
+      },
+      "aligned_last_word": {
+        "word": " 지급됩니다",
+        "start": 96.86,
+        "end": 97.36,
+        "probability": 0.96884
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 16,
+      "clip_id": 9,
+      "start": 98.29,
+      "end": 102.84,
+      "text": "마지막으로 실제 잠금이나 소각이 없는 부정 청구를 넣어봅니다.",
+      "spoken_text": "마지막으로 실제 잠금이나 소각이 없는 부정 청구를 넣어봅니다.",
+      "aligned_first_word": {
+        "word": " 마지막으로",
+        "start": 98.0,
+        "end": 98.98,
+        "probability": 0.99638
+      },
+      "aligned_last_word": {
+        "word": " 넣어봅니다",
+        "start": 102.08,
+        "end": 102.64,
+        "probability": 0.86644
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    },
+    {
+      "id": 17,
+      "clip_id": 9,
+      "start": 103.67,
+      "end": 109.92,
+      "text": "발행과 반환 청구 모두 감시 서버가 자동으로 취소하는 것을 확인할 수 있습니다.",
+      "spoken_text": "발행과 반환 청구 모두 감시 서버가 자동으로 취소하는 것을 확인할 수 있습니다.",
+      "aligned_first_word": {
+        "word": " 발행과",
+        "start": 103.74,
+        "end": 104.3,
+        "probability": 0.83474
+      },
+      "aligned_last_word": {
+        "word": " 있습니다",
+        "start": 109.32,
+        "end": 109.72,
+        "probability": 0.99563
+      },
+      "timing_source": "approved-script acoustic token alignment; measured 10ms waveform onset; 200ms end hold; punctuation-only tokens excluded"
+    }
+  ]
+}

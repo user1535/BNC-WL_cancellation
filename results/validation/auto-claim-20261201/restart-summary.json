@@ -1,0 +1,85 @@
+{
+  "startedAt": "2026-12-01T03:58:47.647Z",
+  "transactionsSubmitted": 0,
+  "deploymentTransactionsSubmitted": 0,
+  "sessionId": "2e3358ae-cb56-49bb-87ac-b03dc2e179b8",
+  "before": {
+    "sourceCount": 2,
+    "claimCount": 2,
+    "balances": {
+      "a": "0x21e19df9af47794e0d8",
+      "b": "0x21e19df9a1caf184a9d",
+      "wwl": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "stopOutput": "Watcher and both local chains stopped; state saved.",
+  "snapshots": [
+    {
+      "name": "a-state.json",
+      "size": 379472,
+      "blockNumber": 178,
+      "validJSON": true
+    },
+    {
+      "name": "b-state.json",
+      "size": 392024,
+      "blockNumber": 178,
+      "validJSON": true
+    },
+    {
+      "name": "a-state.previous.json",
+      "size": 363713,
+      "blockNumber": 169,
+      "validJSON": true
+    },
+    {
+      "name": "b-state.previous.json",
+      "size": 376265,
+      "blockNumber": 169,
+      "validJSON": true
+    }
+  ],
+  "receipts": [
+    {
+      "chain": "a",
+      "txHash": "0xd16e26e8bbd179dd346b0f9318c5abb86e0006a3909a3072ed3a31ad2a7a20bf",
+      "exactReceiptPreserved": true
+    },
+    {
+      "chain": "b",
+      "txHash": "0x8f8ccb44e19144320eb4b1a81793f1217f7d4162c8a10e4c56fcf54100592c07",
+      "exactReceiptPreserved": true
+    },
+    {
+      "chain": "b",
+      "txHash": "0xcffcee1702fbfa2668f027f993e051dde848fc7972a64588880ff8bb85e749cc",
+      "exactReceiptPreserved": true
+    },
+    {
+      "chain": "b",
+      "txHash": "0x8b11023c9a2743f731617ac8e06bf4bc82aff9d78ba302efa3fc1e7539da41ec",
+      "exactReceiptPreserved": true
+    },
+    {
+      "chain": "a",
+      "txHash": "0x586412faf8d606eec1ae787e1c1265622a57f6ac5a437680d58f0640ef47d62c",
+      "exactReceiptPreserved": true
+    },
+    {
+      "chain": "a",
+      "txHash": "0xc3f00b5952054715f3bb06f799fc6140df2adc9b1900cf5e6c5103bd21f6453b",
+      "exactReceiptPreserved": true
+    }
+  ],
+  "result": "passed",
+  "after": {
+    "sourceCount": 2,
+    "claimCount": 2,
+    "balances": {
+      "a": "0x21e19df9af47794e0d8",
+      "b": "0x21e19df9a1caf184a9d",
+      "wwl": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "finishedAt": "2026-12-01T03:58:49.540Z"
+}

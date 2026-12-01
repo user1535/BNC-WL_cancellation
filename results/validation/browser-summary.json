@@ -1,0 +1,505 @@
+{
+  "startedAt": "2026-11-26T06:04:39.258Z",
+  "baseUrl": "http://127.0.0.1:8680",
+  "scope": "native WL lock on 31337 -> wWL mint on 31338 -> wWL burn -> native WL unlock; browser fixture wallet; automatic cancellation watcher",
+  "wallClockChallengeWait": true,
+  "steps": [
+    {
+      "name": "lock-3-wl",
+      "chain": "a",
+      "txHash": "0xac3e00f9ce93c0ec0e5b9155a376dbe1e101cab5a5bb5fab7714a3f9b706dcef",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 21,
+      "gasUsed": "71785",
+      "effectiveGasPrice": "1069893247",
+      "gasFee": "76802286735895",
+      "receipt": "lock-3-wl-receipt.json"
+    },
+    {
+      "name": "submit-mint-claim",
+      "chain": "b",
+      "txHash": "0x0b80c7f787263783f25cd0b9e292f33a7c4ec6481078249591862ebc5d8e4df1",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 23,
+      "gasUsed": "163980",
+      "effectiveGasPrice": "1053636613",
+      "gasFee": "172775331799740",
+      "receipt": "submit-mint-claim-receipt.json"
+    },
+    {
+      "name": "execute-mint-claim",
+      "chain": "b",
+      "txHash": "0x6e40697efe5e631a8f09b71d42f99643f3521d6dc12549ac99542c6d0c9aa436",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 54,
+      "gasUsed": "111337",
+      "effectiveGasPrice": "1000855835",
+      "gasFee": "111432286101395",
+      "receipt": "execute-mint-claim-receipt.json"
+    },
+    {
+      "name": "submit-invalid-mint",
+      "chain": "b",
+      "txHash": "0xe5911ed4c57fdaa432e05d7c82e40c2f7f4caf2aa218c11c92fb94c073e0285d",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 55,
+      "gasUsed": "164040",
+      "effectiveGasPrice": "1000749650",
+      "gasFee": "164162972586000",
+      "receipt": "submit-invalid-mint-receipt.json"
+    },
+    {
+      "name": "submit-invalid-unlock",
+      "chain": "a",
+      "txHash": "0x74313149b473a16726f249767ffb30717af74e58247d3b67a04ab8cc4ee6d5d9",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 58,
+      "gasUsed": "164029",
+      "effectiveGasPrice": "1000500073",
+      "gasFee": "164111026474117",
+      "receipt": "submit-invalid-unlock-receipt.json"
+    },
+    {
+      "name": "burn-3-wwl",
+      "chain": "b",
+      "txHash": "0x383eb56e3e2427d6265d7a110d350387f40240cdf4855b82422f08e05eb7e4f3",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 61,
+      "gasUsed": "52547",
+      "effectiveGasPrice": "1000337067",
+      "gasFee": "52564711859649",
+      "receipt": "burn-3-wwl-receipt.json"
+    },
+    {
+      "name": "submit-unlock-claim",
+      "chain": "a",
+      "txHash": "0xb2af1730911ba38a55b41d7c5ce03151cdc2383be7cc34fbd744bb6e692300ca",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 64,
+      "gasUsed": "163969",
+      "effectiveGasPrice": "1000224850",
+      "gasFee": "164005868429650",
+      "receipt": "submit-unlock-claim-receipt.json"
+    },
+    {
+      "name": "execute-unlock-claim",
+      "chain": "a",
+      "txHash": "0x43f9b5530b0778c8c165b6ca5c427927a8a3be04a4b8a27baf900624b52fff88",
+      "from": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "blockNumber": 96,
+      "gasUsed": "94170",
+      "effectiveGasPrice": "1000003143",
+      "gasFee": "94170295976310",
+      "receipt": "execute-unlock-claim-receipt.json"
+    }
+  ],
+  "checks": [
+    {
+      "name": "lock-source-event-bound",
+      "passed": true,
+      "source": {
+        "chain": "a",
+        "kind": "lock",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "nonce": "1",
+        "sender": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "3000000000000000000",
+        "destinationChain": 31338,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0xac3e00f9ce93c0ec0e5b9155a376dbe1e101cab5a5bb5fab7714a3f9b706dcef",
+        "blockNumber": 21,
+        "blockHash": "0x65ceb52d248c70fa69295a65020d8d71845b03eebb9ec5fded381dfd01bc5e16"
+      }
+    },
+    {
+      "name": "lock-collateral-without-local-token",
+      "passed": true,
+      "totalSupplyB": "0",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "execute-mint-claim-early-execution-rejected",
+      "passed": true,
+      "rpcError": "execution reverted: challenge active"
+    },
+    {
+      "name": "execute-mint-claim-challenge-wait",
+      "passed": true,
+      "waitedMilliseconds": 29107,
+      "executeAfter": 1795673112
+    },
+    {
+      "name": "mint-replay-rejected",
+      "passed": true,
+      "rpcError": "execution reverted: claim not pending"
+    },
+    {
+      "name": "mint-wwl-one-to-one-with-locked-wl",
+      "passed": true,
+      "totalSupplyB": "3000000000000000000",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "submit-invalid-mint-cancelled-cannot-execute",
+      "passed": true,
+      "rpcError": "execution reverted: claim not pending"
+    },
+    {
+      "name": "invalid-mint-does-not-increase-wwl",
+      "passed": true,
+      "totalSupplyB": "3000000000000000000",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "submit-invalid-unlock-cancelled-cannot-execute",
+      "passed": true,
+      "rpcError": "execution reverted: claim not pending"
+    },
+    {
+      "name": "invalid-unlock-does-not-release-funded-vault",
+      "passed": true,
+      "totalSupplyB": "3000000000000000000",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "burn-source-event-bound",
+      "passed": true,
+      "source": {
+        "chain": "b",
+        "kind": "burn",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "nonce": "1",
+        "sender": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "3000000000000000000",
+        "destinationChain": 31337,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0x383eb56e3e2427d6265d7a110d350387f40240cdf4855b82422f08e05eb7e4f3",
+        "blockNumber": 61,
+        "blockHash": "0xe1672f52f762f2fa802502075baa1992596c92b515cbbeaf62e972c02733a3aa"
+      }
+    },
+    {
+      "name": "burn-preserves-vault-before-unlock",
+      "passed": true,
+      "totalSupplyB": "0",
+      "vaultBalance": "3000000000000000000"
+    },
+    {
+      "name": "execute-unlock-claim-early-execution-rejected",
+      "passed": true,
+      "rpcError": "execution reverted: challenge active"
+    },
+    {
+      "name": "execute-unlock-claim-challenge-wait",
+      "passed": true,
+      "waitedMilliseconds": 29858,
+      "executeAfter": 1795673153
+    },
+    {
+      "name": "unlock-replay-rejected",
+      "passed": true,
+      "rpcError": "execution reverted: claim not pending"
+    },
+    {
+      "name": "roundtrip-vault-and-wwl-supply-zero",
+      "passed": true,
+      "totalSupplyB": "0",
+      "vaultBalance": "0"
+    },
+    {
+      "name": "invalid-claims-do-not-mint-or-unlock",
+      "passed": true,
+      "totalSupplyB": "0",
+      "vaultBalance": "0"
+    },
+    {
+      "name": "native-wl-returned-exactly-minus-user-gas",
+      "passed": true,
+      "before": {
+        "a": "10000000000000000000000",
+        "b": "10000000000000000000000"
+      },
+      "after": {
+        "a": "9999999500910522384028",
+        "b": "9999999499064697653216"
+      },
+      "gas": {
+        "a": "499089477615972",
+        "b": "500935302346784"
+      }
+    }
+  ],
+  "cancellations": [
+    {
+      "chain": "b",
+      "claimId": "0xc21c43548eee9840e50d5614c4faa800952a4e2979af5c8efb2625fcc7e7dfea",
+      "transferId": "0x4297a455b30e10a9e5cd090ebf1a1176a080b39668a8d74f1bfbfbe9b743d614",
+      "txHash": "0x0d5a0bfeef18cf0f29d94c976b4655a3f6760bd51eee333f2391c3c0aedcba92",
+      "from": "0xa0ee7a142d267c1f36714e4a8f75612f20a79720",
+      "receipt": "watcher-cancel-b-receipt.json"
+    },
+    {
+      "chain": "a",
+      "claimId": "0xaa4afc3ec0d687dedf0f9ebfa15efd3d1e290983d48f106f0a1902fb3f3f280f",
+      "transferId": "0x6fbc5e6eee5c72177c70261e774c1d72b57b719ec56a067d3536f206634e0fe3",
+      "txHash": "0x476fc2a20be1086e48e560b1b3c793905594c455adbe4e300421ffa9da963395",
+      "from": "0xa0ee7a142d267c1f36714e4a8f75612f20a79720",
+      "receipt": "watcher-cancel-a-receipt.json"
+    }
+  ],
+  "browserErrors": [],
+  "dialogs": [],
+  "protocol": "professor-lock-mint-cancel-v2",
+  "challengeSeconds": 30,
+  "sessionId": "6dd00c29-50e6-4962-93b9-c548a03f5f28",
+  "initialStatus": {
+    "sessionId": "6dd00c29-50e6-4962-93b9-c548a03f5f28",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0xf4a24ea53f0c68f137e906b4db7557e86cccaaf9e8a58371488728fbcb7cb806",
+        "symbol": "WL",
+        "role": "vault",
+        "runtimeCodeSha256": "1c44dbefdfe78a229fa7c2a42652ed2265eae814465613160945ab9da186199d",
+        "bindingTxHash": "0x687363d589f346775632d50336b455e327f3f7b80ec4870416af304377d1b6df",
+        "blockNumber": 19,
+        "timestamp": 1795673078,
+        "vaultBalance": "0",
+        "totalLocked": "0",
+        "totalUnlocked": "0"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x21d0f79a9dac6fb4c83df8663d7cf53ebe3d7f74c03476766c7655a022961cc0",
+        "symbol": "wWL",
+        "role": "wrapped-token",
+        "runtimeCodeSha256": "716b8f2138d74e25c72f798a2718ef6a5d037392c84c0b4a2f0947992c193df5",
+        "bindingTxHash": "0xc029dcde5a6951be03b15ce60ea768c0ba4c67ec16d8421119f74e39b993f43b",
+        "blockNumber": 19,
+        "timestamp": 1795673078,
+        "totalSupply": "0"
+      }
+    },
+    "sources": [],
+    "claims": [],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-11-26T06:04:39.034Z",
+      "lastError": null,
+      "cancelled": 0,
+      "pending": 0,
+      "checks": []
+    }
+  },
+  "wallet": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "nativeBalancesBefore": {
+    "a": "10000000000000000000000",
+    "b": "10000000000000000000000"
+  },
+  "nativeBalancesAfter": {
+    "a": "9999999500910522384028",
+    "b": "9999999499064697653216"
+  },
+  "userGasFees": {
+    "a": "499089477615972",
+    "b": "500935302346784"
+  },
+  "finalStatus": {
+    "sessionId": "6dd00c29-50e6-4962-93b9-c548a03f5f28",
+    "chains": {
+      "a": {
+        "chainId": 31337,
+        "rpcPort": 8693,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 1,
+        "deploymentTxHash": "0xf4a24ea53f0c68f137e906b4db7557e86cccaaf9e8a58371488728fbcb7cb806",
+        "symbol": "WL",
+        "role": "vault",
+        "runtimeCodeSha256": "1c44dbefdfe78a229fa7c2a42652ed2265eae814465613160945ab9da186199d",
+        "bindingTxHash": "0x687363d589f346775632d50336b455e327f3f7b80ec4870416af304377d1b6df",
+        "blockNumber": 96,
+        "timestamp": 1795673155,
+        "vaultBalance": "0",
+        "totalLocked": "3000000000000000000",
+        "totalUnlocked": "3000000000000000000"
+      },
+      "b": {
+        "chainId": 31338,
+        "rpcPort": 8694,
+        "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "deploymentBlock": 2,
+        "deploymentTxHash": "0x21d0f79a9dac6fb4c83df8663d7cf53ebe3d7f74c03476766c7655a022961cc0",
+        "symbol": "wWL",
+        "role": "wrapped-token",
+        "runtimeCodeSha256": "716b8f2138d74e25c72f798a2718ef6a5d037392c84c0b4a2f0947992c193df5",
+        "bindingTxHash": "0xc029dcde5a6951be03b15ce60ea768c0ba4c67ec16d8421119f74e39b993f43b",
+        "blockNumber": 96,
+        "timestamp": 1795673156,
+        "totalSupply": "0"
+      }
+    },
+    "sources": [
+      {
+        "chain": "a",
+        "kind": "lock",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "nonce": "1",
+        "sender": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "3000000000000000000",
+        "destinationChain": 31338,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0xac3e00f9ce93c0ec0e5b9155a376dbe1e101cab5a5bb5fab7714a3f9b706dcef",
+        "blockNumber": 21,
+        "blockHash": "0x65ceb52d248c70fa69295a65020d8d71845b03eebb9ec5fded381dfd01bc5e16"
+      },
+      {
+        "chain": "b",
+        "kind": "burn",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "nonce": "1",
+        "sender": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "3000000000000000000",
+        "destinationChain": 31337,
+        "destinationBridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+        "txHash": "0x383eb56e3e2427d6265d7a110d350387f40240cdf4855b82422f08e05eb7e4f3",
+        "blockNumber": 61,
+        "blockHash": "0xe1672f52f762f2fa802502075baa1992596c92b515cbbeaf62e972c02733a3aa"
+      }
+    ],
+    "claims": [
+      {
+        "chain": "a",
+        "action": "unlock",
+        "claimId": "0xaa4afc3ec0d687dedf0f9ebfa15efd3d1e290983d48f106f0a1902fb3f3f280f",
+        "transferId": "0x6fbc5e6eee5c72177c70261e774c1d72b57b719ec56a067d3536f206634e0fe3",
+        "sourceNonce": "1795673117108",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "executeAfter": 1795673147,
+        "status": 2,
+        "consumed": false,
+        "txHash": "0x74313149b473a16726f249767ffb30717af74e58247d3b67a04ab8cc4ee6d5d9",
+        "cancelTxHash": "0x476fc2a20be1086e48e560b1b3c793905594c455adbe4e300421ffa9da963395",
+        "executeTxHash": null
+      },
+      {
+        "chain": "a",
+        "action": "unlock",
+        "claimId": "0x105ae7d4620a5da19f1bb3e0b6bac6035e3edc39ff6e6f167d1b6ac70ef434b7",
+        "transferId": "0x26492058a01d28d7d3e442db1f29d8ae1510feae92b880f3da726c3f2b0f2a3d",
+        "sourceNonce": "1",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "3000000000000000000",
+        "executeAfter": 1795673153,
+        "status": 3,
+        "consumed": true,
+        "txHash": "0xb2af1730911ba38a55b41d7c5ce03151cdc2383be7cc34fbd744bb6e692300ca",
+        "cancelTxHash": null,
+        "executeTxHash": "0x43f9b5530b0778c8c165b6ca5c427927a8a3be04a4b8a27baf900624b52fff88"
+      },
+      {
+        "chain": "b",
+        "action": "mint",
+        "claimId": "0x80f948dc916417edbd3d2bf70db27700c779dd6907f9166d927ef27a4d2f48e4",
+        "transferId": "0x795f3e80a60304670fd0be61bdaf557730f112756726a2dbb6613750fc782bdd",
+        "sourceNonce": "1",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "3000000000000000000",
+        "executeAfter": 1795673112,
+        "status": 3,
+        "consumed": true,
+        "txHash": "0x0b80c7f787263783f25cd0b9e292f33a7c4ec6481078249591862ebc5d8e4df1",
+        "cancelTxHash": null,
+        "executeTxHash": "0x6e40697efe5e631a8f09b71d42f99643f3521d6dc12549ac99542c6d0c9aa436"
+      },
+      {
+        "chain": "b",
+        "action": "mint",
+        "claimId": "0xc21c43548eee9840e50d5614c4faa800952a4e2979af5c8efb2625fcc7e7dfea",
+        "transferId": "0x4297a455b30e10a9e5cd090ebf1a1176a080b39668a8d74f1bfbfbe9b743d614",
+        "sourceNonce": "1795673114272",
+        "recipient": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "amount": "1000000000000000000",
+        "executeAfter": 1795673145,
+        "status": 2,
+        "consumed": false,
+        "txHash": "0xe5911ed4c57fdaa432e05d7c82e40c2f7f4caf2aa218c11c92fb94c073e0285d",
+        "cancelTxHash": "0x0d5a0bfeef18cf0f29d94c976b4655a3f6760bd51eee333f2391c3c0aedcba92",
+        "executeTxHash": null
+      }
+    ],
+    "watcher": {
+      "mode": "auto-cancel",
+      "running": true,
+      "lastPoll": "2026-11-26T06:05:56.709Z",
+      "lastError": null,
+      "cancelled": 2,
+      "pending": 0,
+      "checks": [
+        {
+          "time": "2026-11-26T06:04:43.115Z",
+          "chain": "b",
+          "claimId": "0x80f948dc916417edbd3d2bf70db27700c779dd6907f9166d927ef27a4d2f48e4",
+          "decision": "valid",
+          "reason": "source-lock-matches",
+          "txHash": null
+        },
+        {
+          "time": "2026-11-26T06:05:15.249Z",
+          "chain": "b",
+          "claimId": "0xc21c43548eee9840e50d5614c4faa800952a4e2979af5c8efb2625fcc7e7dfea",
+          "decision": "cancel-sent",
+          "reason": "source-lock-not-found",
+          "txHash": "0x0d5a0bfeef18cf0f29d94c976b4655a3f6760bd51eee333f2391c3c0aedcba92"
+        },
+        {
+          "time": "2026-11-26T06:05:16.154Z",
+          "chain": "b",
+          "claimId": "0xc21c43548eee9840e50d5614c4faa800952a4e2979af5c8efb2625fcc7e7dfea",
+          "decision": "cancelled",
+          "reason": "source-lock-not-found",
+          "txHash": "0x0d5a0bfeef18cf0f29d94c976b4655a3f6760bd51eee333f2391c3c0aedcba92"
+        },
+        {
+          "time": "2026-11-26T06:05:18.253Z",
+          "chain": "a",
+          "claimId": "0xaa4afc3ec0d687dedf0f9ebfa15efd3d1e290983d48f106f0a1902fb3f3f280f",
+          "decision": "cancel-sent",
+          "reason": "source-burn-not-found",
+          "txHash": "0x476fc2a20be1086e48e560b1b3c793905594c455adbe4e300421ffa9da963395"
+        },
+        {
+          "time": "2026-11-26T06:05:19.174Z",
+          "chain": "a",
+          "claimId": "0xaa4afc3ec0d687dedf0f9ebfa15efd3d1e290983d48f106f0a1902fb3f3f280f",
+          "decision": "cancelled",
+          "reason": "source-burn-not-found",
+          "txHash": "0x476fc2a20be1086e48e560b1b3c793905594c455adbe4e300421ffa9da963395"
+        },
+        {
+          "time": "2026-11-26T06:05:24.226Z",
+          "chain": "a",
+          "claimId": "0x105ae7d4620a5da19f1bb3e0b6bac6035e3edc39ff6e6f167d1b6ac70ef434b7",
+          "decision": "valid",
+          "reason": "source-burn-matches",
+          "txHash": null
+        }
+      ]
+    }
+  },
+  "browserSignedTransactions": 8,
+  "automaticCancellationTransactions": 2,
+  "result": "passed",
+  "finishedAt": "2026-11-26T06:05:57.146Z"
+}

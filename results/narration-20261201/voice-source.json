@@ -1,0 +1,17 @@
+{
+  "aiGenerated": true,
+  "inference": "local CPU; no narration text or source video uploaded",
+  "model": "Supertone/supertonic-2",
+  "revision": "75e6727618a02f323c720cba9478152d4bc16ca4",
+  "modelLicense": "OpenRAIL-M",
+  "modelSource": "https://huggingface.co/Supertone/supertonic-2",
+  "helperSource": "https://github.com/supertone-oss-archive/supertonic",
+  "voice": "M1",
+  "language": "ko",
+  "terms": {
+    "WL": "더블유 엘",
+    "wWL": "랩트 더블유 엘",
+    "Vault": "볼트",
+    "RPC": "알피씨"
+  }
+}

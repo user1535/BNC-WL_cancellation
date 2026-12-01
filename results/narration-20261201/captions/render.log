@@ -1,0 +1,90 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/home/gangryun/BNC-WL-cancellation/results/narration-20261201/wl-bridge-korean-narration.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    creation_time   : 2026-12-01T04:08:49.000000Z
+    title           : WL bridge demo - Korean AI narration
+    artist          : Microsoft Game DVR
+    encoder         : Lavf61.1.100
+    comment         : Original audio removed. Korean synthetic narration generated locally. Video stream copied without re-encoding.
+  Duration: 00:01:50.48, start: 0.000000, bitrate: 1070 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 1920x1032 [SAR 1:1 DAR 80:43], 880 kb/s, 11.81 fps, 60 tbr, 30k tbn (default)
+      Metadata:
+        creation_time   : 2026-12-01T04:08:49.000000Z
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : AVC Coding
+  Stream #0:1[0x2](kor): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 187 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-01T04:08:49.000000Z
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+[Parsed_ass_1 @ 0xd0936c0] libass API version: 0x1703000
+[Parsed_ass_1 @ 0xd0936c0] libass source: commit: 0.17.3-12-g5c00ca266dd49dd7cf93a79f09a661ab1ff66439
+[Parsed_ass_1 @ 0xd0936c0] Shaper: FriBidi 1.0.11 (SIMPLE) HarfBuzz-ng 3.1.1 (COMPLEX)
+[Parsed_ass_1 @ 0xd0936c0] Loading font file 'fonts/NanumBarunGothic.ttf'
+[Parsed_ass_1 @ 0xd0936c0] Loading font file 'fonts/LICENSE.txt'
+[Parsed_ass_1 @ 0xd0936c0] Error opening memory font 'LICENSE.txt'
+[Parsed_ass_1 @ 0xd0936c0] Using font provider fontconfig
+[Parsed_ass_1 @ 0xd0936c0] Added subtitle file: 'captions.ass' (3 styles, 39 events)
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+  Stream #0:1 -> #0:1 (copy)
+[Parsed_ass_1 @ 0x70c9980027c0] libass API version: 0x1703000
+[Parsed_ass_1 @ 0x70c9980027c0] libass source: commit: 0.17.3-12-g5c00ca266dd49dd7cf93a79f09a661ab1ff66439
+[Parsed_ass_1 @ 0x70c9980027c0] Shaper: FriBidi 1.0.11 (SIMPLE) HarfBuzz-ng 3.1.1 (COMPLEX)
+[Parsed_ass_1 @ 0x70c9980027c0] Loading font file 'fonts/NanumBarunGothic.ttf'
+[Parsed_ass_1 @ 0x70c9980027c0] Loading font file 'fonts/LICENSE.txt'
+[Parsed_ass_1 @ 0x70c9980027c0] Error opening memory font 'LICENSE.txt'
+[Parsed_ass_1 @ 0x70c9980027c0] Using font provider fontconfig
+[Parsed_ass_1 @ 0x70c9980027c0] Added subtitle file: 'captions.ass' (3 styles, 39 events)
+[libx264 @ 0xcfb2500] using SAR=1/1
+[libx264 @ 0xcfb2500] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 0xcfb2500] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0xcfb2500] 264 - core 164 r3191 4613ac3 - H.264/MPEG-4 AVC codec - Copyleft 2003-2024 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=4 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=crf mbtree=1 crf=18.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '/tmp/bnc-video-captions/wl-bridge-korean-captioned.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    comment         : Original audio removed. Korean synthetic narration generated locally. Video stream copied without re-encoding.
+    title           : WL bridge demo - Korean AI narration
+    artist          : Microsoft Game DVR
+    encoder         : Lavf61.1.100
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(progressive), 1920x1032 [SAR 1:1 DAR 80:43], q=2-31, 30 fps, 15360 tbn (default)
+      Metadata:
+        creation_time   : 2026-12-01T04:08:49.000000Z
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.3.100 libx264
+      Side data:
+        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(kor): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 187 kb/s (default)
+      Metadata:
+        creation_time   : 2026-12-01T04:08:49.000000Z
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+[Parsed_ass_1 @ 0x70c9980027c0] fontselect: (NanumBarunGothic, 400, 0) -> NanumBarunGothic, 0, NanumBarunGothic
+[Parsed_ass_1 @ 0x70c9980027c0] fontselect: (NanumBarunGothic, 700, 0) -> NanumBarunGothic, 0, NanumBarunGothic
+frame=    5 fps=0.0 q=24.0 size=       0KiB time=00:00:00.10 bitrate=   3.8kbits/s dup=2 drop=0 speed= 0.2x    frame=   73 fps= 73 q=24.0 size=       0KiB time=00:00:02.36 bitrate=   0.2kbits/s dup=2 drop=0 speed=2.37x    frame=  143 fps= 95 q=24.0 size=     256KiB time=00:00:04.70 bitrate= 446.3kbits/s dup=2 drop=0 speed=3.13x    frame=  215 fps=107 q=24.0 size=     256KiB time=00:00:07.10 bitrate= 295.4kbits/s dup=2 drop=0 speed=3.55x    frame=  277 fps=111 q=24.0 size=     512KiB time=00:00:09.16 bitrate= 457.6kbits/s dup=2 drop=0 speed=3.67x    frame=  341 fps=114 q=24.0 size=     768KiB time=00:00:11.30 bitrate= 556.8kbits/s dup=2 drop=0 speed=3.77x    frame=  413 fps=118 q=24.0 size=     768KiB time=00:00:13.70 bitrate= 459.3kbits/s dup=2 drop=0 speed=3.91x    frame=  479 fps=120 q=24.0 size=    1024KiB time=00:00:15.90 bitrate= 527.6kbits/s dup=2 drop=0 speed=3.97x    frame=  544 fps=121 q=24.0 size=    1024KiB time=00:00:18.06 bitrate= 464.3kbits/s dup=2 drop=0 speed=4.01x    frame=  611 fps=122 q=24.0 size=    1280KiB time=00:00:20.30 bitrate= 516.6kbits/s dup=2 drop=0 speed=4.06x    frame=  677 fps=123 q=24.0 size=    1280KiB time=00:00:22.50 bitrate= 466.1kbits/s dup=2 drop=0 speed=4.09x    frame=  750 fps=125 q=24.0 size=    1280KiB time=00:00:24.93 bitrate= 420.6kbits/s dup=2 drop=0 speed=4.15x    frame=  812 fps=125 q=24.0 size=    1792KiB time=00:00:27.00 bitrate= 543.7kbits/s dup=2 drop=0 speed=4.15x    frame=  881 fps=126 q=24.0 size=    1792KiB time=00:00:29.30 bitrate= 501.0kbits/s dup=2 drop=0 speed=4.18x    frame=  940 fps=125 q=24.0 size=    1792KiB time=00:00:31.26 bitrate= 469.5kbits/s dup=2 drop=0 speed=4.17x    frame= 1010 fps=126 q=24.0 size=    2048KiB time=00:00:33.60 bitrate= 499.3kbits/s dup=2 drop=0 speed= 4.2x    frame= 1088 fps=128 q=24.0 size=    2048KiB time=00:00:36.20 bitrate= 463.5kbits/s dup=2 drop=0 speed=4.26x    frame= 1156 fps=128 q=24.0 size=    2304KiB time=00:00:38.46 bitrate= 490.7kbits/s dup=2 drop=0 speed=4.27x    frame= 1222 fps=129 q=24.0 size=    2304KiB time=00:00:40.66 bitrate= 464.1kbits/s dup=2 drop=0 speed=4.28x    frame= 1289 fps=129 q=24.0 size=    2560KiB time=00:00:42.90 bitrate= 488.9kbits/s dup=2 drop=0 speed=4.29x    frame= 1366 fps=130 q=24.0 size=    2560KiB time=00:00:45.46 bitrate= 461.3kbits/s dup=2 drop=0 speed=4.33x    frame= 1443 fps=131 q=24.0 size=    2816KiB time=00:00:48.03 bitrate= 480.3kbits/s dup=2 drop=0 speed=4.36x    frame= 1508 fps=131 q=24.0 size=    2816KiB time=00:00:50.20 bitrate= 459.5kbits/s dup=2 drop=0 speed=4.36x    frame= 1576 fps=131 q=24.0 size=    3072KiB time=00:00:52.46 bitrate= 479.7kbits/s dup=2 drop=0 speed=4.37x    frame= 1632 fps=131 q=24.0 size=    3072KiB time=00:00:54.33 bitrate= 463.2kbits/s dup=2 drop=0 speed=4.34x    frame= 1703 fps=131 q=24.0 size=    3328KiB time=00:00:56.70 bitrate= 480.8kbits/s dup=2 drop=0 speed=4.36x    frame= 1777 fps=132 q=24.0 size=    3584KiB time=00:00:59.16 bitrate= 496.2kbits/s dup=2 drop=0 speed=4.38x    frame= 1849 fps=132 q=24.0 size=    3584KiB time=00:01:01.56 bitrate= 476.9kbits/s dup=2 drop=0 speed= 4.4x    frame= 1911 fps=132 q=24.0 size=    3840KiB time=00:01:03.63 bitrate= 494.4kbits/s dup=2 drop=0 speed=4.39x    frame= 1980 fps=132 q=24.0 size=    3840KiB time=00:01:05.93 bitrate= 477.1kbits/s dup=2 drop=0 speed=4.39x    frame= 2044 fps=132 q=24.0 size=    4096KiB time=00:01:08.06 bitrate= 493.0kbits/s dup=2 drop=0 speed=4.39x    frame= 2109 fps=132 q=24.0 size=    4096KiB time=00:01:10.23 bitrate= 477.8kbits/s dup=2 drop=0 speed=4.39x    frame= 2186 fps=132 q=24.0 size=    4352KiB time=00:01:12.80 bitrate= 489.7kbits/s dup=2 drop=0 speed=4.41x    frame= 2250 fps=132 q=24.0 size=    4352KiB time=00:01:14.93 bitrate= 475.8kbits/s dup=2 drop=0 speed= 4.4x    frame= 2328 fps=133 q=24.0 size=    4608KiB time=00:01:17.53 bitrate= 486.9kbits/s dup=2 drop=0 speed=4.42x    frame= 2396 fps=133 q=24.0 size=    4608KiB time=00:01:19.80 bitrate= 473.0kbits/s dup=2 drop=0 speed=4.43x    frame= 2469 fps=133 q=24.0 size=    4608KiB time=00:01:22.23 bitrate= 459.0kbits/s dup=2 drop=0 speed=4.44x    frame= 2538 fps=133 q=24.0 size=    4864KiB time=00:01:24.53 bitrate= 471.4kbits/s dup=2 drop=0 speed=4.44x    frame= 2612 fps=134 q=24.0 size=    4864KiB time=00:01:27.00 bitrate= 458.0kbits/s dup=2 drop=0 speed=4.46x    frame= 2684 fps=134 q=24.0 size=    5120KiB time=00:01:29.40 bitrate= 469.2kbits/s dup=2 drop=0 speed=4.46x    frame= 2750 fps=134 q=24.0 size=    5120KiB time=00:01:31.60 bitrate= 457.9kbits/s dup=2 drop=0 speed=4.46x    frame= 2819 fps=134 q=24.0 size=    5376KiB time=00:01:33.90 bitrate= 469.0kbits/s dup=2 drop=0 speed=4.47x    frame= 2874 fps=133 q=24.0 size=    5376KiB time=00:01:35.73 bitrate= 460.0kbits/s dup=2 drop=0 speed=4.45x    frame= 2938 fps=133 q=24.0 size=    5632KiB time=00:01:37.86 bitrate= 471.4kbits/s dup=2 drop=0 speed=4.44x    frame= 3001 fps=133 q=24.0 size=    5888KiB time=00:01:39.96 bitrate= 482.5kbits/s dup=2 drop=0 speed=4.44x    frame= 3066 fps=133 q=24.0 size=    6144KiB time=00:01:42.13 bitrate= 492.8kbits/s dup=2 drop=0 speed=4.43x    frame= 3130 fps=133 q=24.0 size=    6144KiB time=00:01:44.26 bitrate= 482.7kbits/s dup=2 drop=0 speed=4.43x    frame= 3199 fps=133 q=24.0 size=    6400KiB time=00:01:46.56 bitrate= 492.0kbits/s dup=2 drop=0 speed=4.43x    frame= 3254 fps=133 q=24.0 size=    6656KiB time=00:01:48.40 bitrate= 503.0kbits/s dup=2 drop=0 speed=4.42x    [mp4 @ 0xcfb2dc0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0xcfe2000] video:4464KiB audio:2524KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 1.719323%
+frame= 3314 fps=132 q=-1.0 Lsize=    7108KiB time=00:01:50.40 bitrate= 527.5kbits/s dup=2 drop=0 speed=4.41x    
+[libx264 @ 0xcfb2500] frame I:14    Avg QP: 8.60  size:140009
+[libx264 @ 0xcfb2500] frame P:900   Avg QP:13.68  size:  2394
+[libx264 @ 0xcfb2500] frame B:2400  Avg QP:18.06  size:   190
+[libx264 @ 0xcfb2500] consecutive B-frames:  2.5%  2.0%  2.2% 93.3%
+[libx264 @ 0xcfb2500] mb I  I16..4: 67.5%  7.2% 25.3%
+[libx264 @ 0xcfb2500] mb P  I16..4:  1.5%  0.2%  0.3%  P16..4:  1.3%  0.2%  0.1%  0.0%  0.0%    skip:96.4%
+[libx264 @ 0xcfb2500] mb B  I16..4:  0.1%  0.0%  0.0%  B16..8:  0.5%  0.0%  0.0%  direct: 0.2%  skip:99.2%  L0:49.5% L1:49.9% BI: 0.5%
+[libx264 @ 0xcfb2500] 8x8 transform intra:8.8% inter:31.9%
+[libx264 @ 0xcfb2500] coded y,uvDC,uvAC intra: 13.6% 18.0% 15.1% inter: 0.1% 0.4% 0.1%
+[libx264 @ 0xcfb2500] i16 v,h,dc,p: 40% 60%  0%  0%
+[libx264 @ 0xcfb2500] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 35% 10% 53%  0%  0%  0%  0%  0%  1%
+[libx264 @ 0xcfb2500] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 29% 34% 20%  2%  3%  3%  4%  2%  4%
+[libx264 @ 0xcfb2500] i8c dc,h,v,p: 60% 33%  6%  1%
+[libx264 @ 0xcfb2500] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0xcfb2500] ref P L0: 78.0% 22.0%
+[libx264 @ 0xcfb2500] ref B L0: 90.3%  9.7%
+[libx264 @ 0xcfb2500] ref B L1: 95.8%  4.2%
+[libx264 @ 0xcfb2500] kb/s:330.98

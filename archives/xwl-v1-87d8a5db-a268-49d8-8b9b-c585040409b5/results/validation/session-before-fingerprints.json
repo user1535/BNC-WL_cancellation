@@ -1,0 +1,31 @@
+{
+  "protocol": "professor-monitor-cancel-v1",
+  "sessionId": "87d8a5db-a268-49d8-8b9b-c585040409b5",
+  "createdAt": "2026-11-26T05:36:39.393Z",
+  "challengeSeconds": 30,
+  "canceller": "0xa0Ee7A142d267C1f36714E4a8F75612F20a79720",
+  "accounts": [
+    "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+    "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+  ],
+  "chains": {
+    "a": {
+      "chainId": 31337,
+      "rpcPort": 8693,
+      "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "deploymentBlock": 1,
+      "deploymentTxHash": "0x51a6288cfc9b5e457433d680bd59b02c5040bc049b8a752837bbe24a6fa5289b",
+      "symbol": "xWL",
+      "bindingTxHash": "0x8ca930a29f27eab193cef91024452468004fae7bc645e1b81d2aaf1aa120bf55"
+    },
+    "b": {
+      "chainId": 31338,
+      "rpcPort": 8694,
+      "bridge": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "deploymentBlock": 2,
+      "deploymentTxHash": "0x91cf486100c47a20e6912b3b390906133e486bbde48f82b995a020a14813f867",
+      "symbol": "wWL",
+      "bindingTxHash": "0xcb04aaaa94c79587c50d54da64931dcfdeabd3b854881cf09c90168eefe4e4f6"
+    }
+  }
+}

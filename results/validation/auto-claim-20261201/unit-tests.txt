@@ -1,0 +1,36 @@
+✔ lock: one action submits and executes after destination timestamp (48.565595ms)
+✔ burn: one action submits and executes after destination timestamp (26.18116ms)
+✔ foreign matching source log is ignored; exactly one local source event is selected (23.557548ms)
+✔ failed source receipt sends no destination claim (9.226536ms)
+✔ missing source event sends no destination claim (8.135609ms)
+✔ ambiguous source events sends no destination claim (9.704931ms)
+✔ sender mismatch sends no destination claim (8.278657ms)
+✔ recipient mismatch sends no destination claim (9.426743ms)
+✔ amount mismatch sends no destination claim (8.660251ms)
+✔ destination chain mismatch sends no destination claim (9.681106ms)
+✔ destination contract mismatch sends no destination claim (9.139947ms)
+✔ zero nonce sends no destination claim (7.853317ms)
+✔ transfer ID mismatch sends no destination claim (8.58217ms)
+✔ lost response after mining recovers the exact receipt without another transaction (21.761092ms)
+✔ uncertain broadcast retries identical signed bytes and nonce (29.162241ms)
+✔ an exact existing pending claim is reused, avoiding another submission (18.580204ms)
+✔ existing status 2 does not submit or execute again (10.156697ms)
+✔ existing status 3 does not submit or execute again (12.685812ms)
+✔ existing claim without exact event stops instead of duplicate submission (11.537124ms)
+✔ consumed source ID does not authorize another claim (8.196471ms)
+✔ cancelOnWait stops automatic execution (14.86146ms)
+✔ consumeOnWait stops automatic execution (14.701996ms)
+✔ auto execution opt-out registers only (14.897898ms)
+✔ second tab cannot transact while first owns shared wallet lock (19.874041ms)
+✔ reload resumes a pending journal without repeating source or claim (22.442395ms)
+✔ completed journal automatic resume sends no transactions (18.591216ms)
+✔ session and address journal namespaces differ (0.262972ms)
+✔ pre-sign failure is archived before replacing it with a valid new action (20.354738ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 451.465317

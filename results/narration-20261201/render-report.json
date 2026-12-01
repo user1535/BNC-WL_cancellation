@@ -1,0 +1,114 @@
+{
+  "result": "passed",
+  "createdAt": "2026-12-01T04:58:40.728797+00:00",
+  "source": "/home/gangryun/.codex/attachments/1ce2229f-8493-44ec-85f3-20b60c1ff084/ChatGPT 2026-12-01 13-07-01.mp4",
+  "output": "wl-bridge-korean-narration.mp4",
+  "durationSeconds": 110.48,
+  "sourceSha256": "555fd0275866bd80d77565f206501ea3fd9f3c02e5a1dddf396430cd7f070fe2",
+  "outputSha256": "c4fbb1579f4b2bcb96f75cdd02620257dac0ffc69c0e9682de076e9513f7b468",
+  "outputBytes": 14790004,
+  "originalAudioRemoved": true,
+  "replacementAudioTracks": 1,
+  "videoReencoded": false,
+  "videoPacketHash": "SHA256=6980b1cab936df4e7b6b0636c971566bd06158a6421fae098710f69c42f35102",
+  "originalVideoPacketHash": "SHA256=6980b1cab936df4e7b6b0636c971566bd06158a6421fae098710f69c42f35102",
+  "audioPacketHash": "SHA256=1739f60f0b275b5eadf20fcc10fe7548546649d2bb371c7cfdf4af02ce9b6fde",
+  "originalAudioPacketHash": "SHA256=d048c74c56612efac7f094bfb44d6559cf89ac3ade5b38ac0cbedcdcea7e2be5",
+  "inference": {
+    "engine": "Supertonic 2",
+    "voice": "M1",
+    "language": "ko",
+    "localOnly": true,
+    "textUploaded": false
+  },
+  "speechSegments": [
+    {
+      "id": 1,
+      "windowStart": 0,
+      "windowEnd": 12,
+      "audioStart": 0.08,
+      "audioEnd": 11.7,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 2,
+      "windowStart": 12,
+      "windowEnd": 21,
+      "audioStart": 12.08,
+      "audioEnd": 20.69997732426304,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 3,
+      "windowStart": 21,
+      "windowEnd": 36,
+      "audioStart": 21.08,
+      "audioEnd": 35.69997732426304,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 4,
+      "windowStart": 36,
+      "windowEnd": 51,
+      "audioStart": 36.08,
+      "audioEnd": 50.69997732426304,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 5,
+      "windowStart": 51,
+      "windowEnd": 63,
+      "audioStart": 51.08,
+      "audioEnd": 62.69997732426304,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 6,
+      "windowStart": 63,
+      "windowEnd": 78,
+      "audioStart": 63.08,
+      "audioEnd": 77.59469387755102,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 7,
+      "windowStart": 78,
+      "windowEnd": 93,
+      "audioStart": 78.08,
+      "audioEnd": 92.69997732426305,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 8,
+      "windowStart": 93,
+      "windowEnd": 98,
+      "audioStart": 93.08,
+      "audioEnd": 97.69997732426305,
+      "fullSpeechRetained": true
+    },
+    {
+      "id": 9,
+      "windowStart": 98,
+      "windowEnd": 110.48,
+      "audioStart": 98.08,
+      "audioEnd": 110.17997732426304,
+      "fullSpeechRetained": true
+    }
+  ],
+  "normalization": {
+    "input_i": "-23.54",
+    "input_tp": "-8.02",
+    "input_lra": "3.60",
+    "input_thresh": "-34.07",
+    "output_i": "-16.01",
+    "output_tp": "-1.50",
+    "output_lra": "3.40",
+    "output_thresh": "-26.73",
+    "normalization_type": "dynamic",
+    "target_offset": "0.01"
+  },
+  "decodeErrors": [],
+  "videoFrameSize": "1920x1032",
+  "audioSampleRate": 48000,
+  "audioChannels": 2
+}
